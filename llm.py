@@ -1,6 +1,7 @@
 """OpenAI calls: (1) extract a patient profile from free text, (2) score trial eligibility."""
 import json
 import os
+import re
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -10,6 +11,7 @@ from openai import OpenAI
 
 load_dotenv(Path(__file__).parent / ".env")
 MODEL = os.getenv("OPENAI_MODEL", "gpt-5.4-mini")
+PREGNANCY = re.compile(r"pregnan|breast-?\s?feeding|lactating", re.I)
 BATCH = 8  # trials per scoring call; batches run in parallel
 
 
@@ -67,7 +69,10 @@ MATCH_SCHEMA = {
                         "additionalProperties": False,
                     }},
                     "score": {"type": "integer", "description": "0-100 eligibility likelihood"},
-                    "question_for_doctor": {"type": "string"},
+                    "question_for_doctor": {"type": "string", "description":
+                                            "One question in the patient's own voice, using I/my "
+                                            "and never he/she, e.g. 'Are my kidney tests good "
+                                            "enough for this trial?'"},
                 },
                 "required": ["nct_id", "plain_summary", "criteria", "score",
                              "question_for_doctor"],
@@ -118,7 +123,8 @@ def _score_batch(profile: dict, trials: list[dict]) -> list[dict]:
         "and the profile. List up to 12 criteria that matter most for this patient. "
         "Use status 'unknown' when the profile does not say. Use 'failed' ONLY when a stated "
         "profile fact contradicts the criterion, never because information is missing. An "
-        "exclusion the patient clearly avoids is 'met'. A disease-stage or setting "
+        "exclusion the patient clearly avoids is 'met'. Leave out requirements that cannot "
+        "apply to the patient (e.g. pregnancy for a man), and never list the same one twice. A disease-stage or setting "
         "mismatch IS a failure (e.g. trial requires advanced/metastatic disease, patient is "
         "early-stage; trial requires a mutation or receptor type the patient does not have). "
         "Score 0-100: any clear failure scores 20 or less; all key criteria met scores 70+. "
@@ -132,6 +138,11 @@ def _score_batch(profile: dict, trials: list[dict]) -> list[dict]:
             fact = (c["patient_fact"] or "").strip()
             if not fact and c["status"] == "failed":  # no evidence, so not a failure
                 c["status"] = "unknown"
+            # the model still lists these for men sometimes; a real mismatch (failed) is kept
+            if (profile["sex"] == "MALE" and c["status"] != "failed"
+                    and PREGNANCY.search(c["criterion"])
+                    and "partner" not in c["criterion"].lower()):
+                continue
             shown = c["criterion"]
             if c["status"] == "failed":
                 shown += f" (you: {fact})"
