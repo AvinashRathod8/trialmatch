@@ -1,0 +1,1206 @@
+{
+ "profile": {
+  "condition": "type 1 diabetes",
+  "broad_condition": "diabetes mellitus",
+  "search_terms": [],
+  "age": 34,
+  "sex": "MALE",
+  "location": "London",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "key_facts": [
+   "Type 1 diabetes diagnosed 10 years ago",
+   "Uses an insulin pump",
+   "HbA1c around 8"
+  ]
+ },
+ "trials": [
+  {
+   "nct_id": "NCT07111520",
+   "title": "A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327 is Safe and Potentially Beneficial for People With Advanced Non-small Cell Lung Cancer (NSCLC)",
+   "conditions": [
+    "Non-small Cell Lung Cancer"
+   ],
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "summary": "This is a multi-site, open-label, dose-finding study, consisting of a main study (Parts 1, 2a, and 2b) and a substudy (Parts 1 and 2).\n\nThis study will enroll adult participants with histologically or cytologically confirmed NSCLC that is advanced (i.e., either metastatic or recurrent tumors with no known curative treatment available).\n\nThe main study aims to investigate the combination of BNT326 (also known as YL202) with pumitamig (also known as BNT327 or PM8002) in participants with relapsed, progressive as well as treatment-na\u00efve, advanced/metastatic non-small cell lung cancer (NSCLC).\n\nThe substudy will investigate BNT326 in combination with BNT316 (also known as gotistobart or ONC-392) in participants with histologically or cytologically confirmed advanced actionable genomic alterations (AGA)-negative non-squamous and squamous NSCLC.\n\nThe main goals of the study are:\n\n1. To find the best dose levels (DLs) for the combination of BNT326 with pumitamig and for the combination of BNT326 with BNT316.\n2. To look at how well participants with advanced NSCLC tolerate the combination therapies (for example, which side effects participants experience and how severe they are).\n3. To look at how well the combination therapies work to shrink the tumor in participants with advanced NSCLC.",
+   "criteria": "Key Inclusion Criteria (applicable to all participants and all parts unless otherwise specified):\n\n* Adults aged \u226518 years at the time of giving informed consent. Local laws will be followed if the age of consent is older.\n* Have measurable disease defined by RECIST v1.1.\n* Have Eastern Cooperative Oncology Group performance status of 0 or 1.\n* Have adequate organ and bone marrow function within 7 days before randomization/enrollment as defined in the protocol.\n* Have advanced (i.e., metastatic or locally recurrent where local therapy with curative intent is not possible) non-squamous or squamous NSCLC.\n\nCohort-specific inclusion criteria\n\nMain study Part 1, 2L+, squamous or non-squamous NSCLC, AGA-negative/positive, any PD-L1 (NOTE: regimens used as neoadjuvant and/or adjuvant treatment may be considered as prior lines for advanced disease if relapse occurred within 6 months of the last dose.)\n\n* for AGA-negative NSCLC only:\n\n  * Have no actionable genomic alterations, such as EGFR mutations, anaplastic lymphoma kinase (ALK) gene rearrangements, or other genomic alterations for which targeted molecular therapies are available.\n  * Have experienced relapse or progression during or after treatment with standard systemic therapy in the advanced/metastatic setting or discontinued from prior therapy due to intolerance.\n  * Participants must have received 1 to 3 lines of systemic treatment in the metastatic setting, which can include anti-PD-1/PD-L1 therapy, chemotherapy, and anti-angiogenic agents. These treatments may be administered concurrently or sequentially. However, prior chemotherapy treatment must be limited to 2 lines or less.\n* for AGA-positive NSCLC only (excluding EGFR activating mutation):\n\n  * Have documented positive test results for one or more actionable genomic alteration: EGFR (other than activating mutations), ALK, ROS proto-oncogene 1 (ROS1), gene encoding the hepatocyte growth factor receptor (MET), human gene that encodes a protein called B-Raf (BRAF), rearranged during transfection (RET), neurotrophic tropomyosin-receptor kinase (NTRK), human epidermal growth factor receptor 2 (HER2), Kirsten rat sarcoma virus (KRAS), or other genomic alteration with available targeted therapy.\n  * Must have received at least one prior systemic therapy for advanced disease, which must have included targeted treatment for actionable genomic alterations, which include alterations such as EGFR (other than activating mutations), ALK, ROS1, MET, BRAF, RET, NTRK, HER2, KRAS, or other alterations for which targeted therapies are available as a part of local standard of care (SoC).\n  * Participants may have received between 1 to 3 lines of systemic treatment of anti-PD-1/PD-L1 therapy, chemotherapy, and/or anti-angiogenic agents. These treatments may be administered concurrently (including with tyrosine kinase inhibitor \\[TKI\\]) or sequentially. However, chemotherapy treatment must be limited to 2 lines or less.\n  * Have experienced progression during or after treatment or discontinued from prior therapy due to intolerance.\n* for AGA-positive NSCLC only (with EGFR activating mutation):\n\n  * Have documented positive test results for an EGFR-sensitizing mutation (EGFR-sensitizing mutation Exon 21-L858R and 19del).\n  * Participants must have received one or two prior lines of systemic therapy for advanced and/or metastatic disease, which must include treatment with an approved EGFR TKI, with at least one being a third-generation EGFR TKI.\n  * Participants receiving an EGFR TKI at the time of signing informed consent may continue to take the EGFR TKI until 5 days prior to Cycle 1 Day 1.\n  * Chemotherapy is permitted only if it was administered in combination with an EGFR TKI as part of a single line of therapy and as the initial (first line) treatment for advanced/metastatic disease.\n  * Have experienced progression during or after treatment or discontinued from prior therapy due to intolerance.\n\nMain study Part 2a (Cohort A), 2L+, squamous or non-squamous NSCLC, AGA-negative/positive, any PD-L1 (NOTE: regimens used as neoadjuvant and/or adjuvant treatment may be considered as prior lines for advanced disease if relapse occurred within 6 months of the last dose.)\n\n* for AGA-positive NSCLC only, excluding EGFR activating mutation:\n\n  * Have documented positive test results for one or more actionable genomic alterations: EGFR (other than activating mutations), ALK, ROS1, MET, BRAF, RET, NTRK, HER2, KRAS, or other genomic alterations, with available targeted therapy.\n  * May have received 1 to 4 lines of systemic treatment, of which one prior systemic therapy for advanced disease must have included targeted treatment for actionable genomic alterations, which include alterations such as EGFR (other than activating mutations), ALK, ROS1, MET, BRAF, RET, NTRK, HER2, KRAS, or other genomic alterations for which targeted therapies are available as part of local SoC.\n  * Other therapies may include anti-PD-1/PD-L1 therapy, chemotherapy, and anti-angiogenic agents. These treatments may be administered concurrently/in combination (including with TKI) or sequentially. However, chemotherapy treatment must be limited to 2 lines or less.\n  * Have experienced progression during or after treatment or discontinued from prior therapy due to intolerance.\n* for AGA-positive NSCLC only, with EGFR activation mutation:\n\n  * Have documented positive test results for an EGFR-sensitizing mutation (EGFR-sensitizing mutation Exon 21-L858R and 19del).\n  * Participants must have received one or two prior lines of systemic therapy for advanced and/or metastatic disease, which must include treatment with an approved EGFR TKI, with at least one being a third-generation EGFR TKI.\n  * Participants receiving an EGFR TKI at the time of signing informed consent may continue to take the EGFR TKI until 5 days prior to Cycle 1 Day 1.\n  * Chemotherapy is permitted only if it was administered in combination with an EGFR TKI as part of a single line of therapy and as the initial (first line) treatment for advanced/metastatic disease.\n  * Have experienced progression during or after treatment or discontinued from prior therapy due to intolerance.\n\nMain study Part 2a (Cohort B), 1L, squamous or non-squamous NSCLC, AGA-negative, any PD-L1\n\n* Have no actionable genomic alterations, such as EGFR mutations, ALK rearrangements, or other genomic alterations for which targeted molecular therapies are available.\n* Have received no systemic anti-cancer treatment in the advanced/metastatic setting. May have received neoadjuvant and/or adjuvant treatment if progression to advanced/metastatic disease occurred at least 6 months after completing such therapy and have not received treatment in the advanced/metastatic setting.\n\nMain study Part 2b (Cohort C), 2L+, squamous or non-squamous NSCLC, AGA-negative or EGFR activating mutation, any PD-L1\n\n* for AGA-negative NSCLC only:\n\n  * Have no actionable genomic alterations, such as EGFR mutations, ALK rearrangements, or other genomic alterations for which targeted molecular therapies are available.\n  * Participants should have received 1 to 4 lines of systemic treatment, which can include anti-PD-1/PD-L1 therapy, chemotherapy, and/or anti-angiogenic agents.\n  * Regimens used as neoadjuvant and/or adjuvant treatment may be considered as prior lines for advanced disease if relapse occurred within 6 months of the last dose.\n* for EGFR-sensitizing mutation NSCLC only:\n\n  * Have documented positive test results for an EGFR-sensitizing mutation (EGFR-sensitizing mutation Exon 21-L858R and 19del).\n  * Have received 1 or 2 prior systemic therapies for advanced and/or metastatic disease with an approved EGFR TKI, which must include one third-generation anti-EGFR TKI.\n  * Participants receiving an EGFR TKI at the time of signing informed consent may continue to take the EGFR TKI until 5 days prior to Cycle 1 Day 1.\n  * Chemotherapy is permitted only if it was administered in combi",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07111520",
+   "site_count": 87,
+   "nearest_site": "Royal Free Hospital, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06435156",
+   "title": "Sotagliflozin in Patients With Heart Failure Symptoms and Type 1 Diabetes",
+   "conditions": [
+    "Type 1 Diabetes",
+    "Heart Failure"
+   ],
+   "phases": [
+    "PHASE2"
+   ],
+   "summary": "People with type 1 diabetes sometimes develop heart failure which can cause symptoms like breathlessness, tiredness or ankle swelling, reduced quality of life and lead to being admitted to hospital or suffering potential fatal consequences. This trial is investigating if a tablet called sotagliflozin, can improve quality of life in people with type 1 diabetes and heart failure. In addition, this trial will also assess the safety and tolerability of sotagliflozin in this population.\n\nIn previous trials that included people with type 2 diabetes and heart failure sotagliflozin was shown to improve patients' symptoms of heart failure, quality of life and reduce the chance of people with heart failure being admitted to hospital or dying. However, people with type 1 diabetes and heart failure were not included in these trials meaning that it is not known if these benefits also apply to this population.\n\nThis trial aims to recruit 320 people with type 1 diabetes and heart failure symptoms in multiple sites in the United Kingdom (UK). This trial will compare the health and quality of life of participants who take sotagliflozin tablets with participants who take placebo tablets, which is a dummy tablet that looks the same as sotagliflozin. Participants will be randomly allocated to one of two groups (i.e. one taking sotagliflozin and the other the placebo) and both the medical team and participants will not know in which group each participant is until the end of the study. Participan",
+   "criteria": "Inclusion Criteria:\n\n1. Age 18 years to \\<85 years.\n2. Type 1 diabetes.\n3. Insulin dose \u22650.5 units/kg body weight at screening or BMI \u226525kg/m2 at screening\n4. Using continuous glucose monitor at screening or willing to use one for the duration of the trial.\n5. Diagnosis of heart failure (HF) or high-risk for HF, defined as any of the following:\n\n   NT-proBNP \u2265250ng/L for those in atrial fibrillation/flutter, \u2265125 ng/L for those in all other rhythms or\n\n   Previous HF hospitalisation where HF was documented as the primary cause of hospitalisation and there was a requirement for loop diuretics or Impaired left ventricular (LV) function (i.e. LVEF \\<50% by any imaging modality) at any time or Preserved LV systolic function (LVEF \u226550%) with left atrial enlargement (2-dimensional measurement of left atrial width \u22653.8cm or left atrial length \u22655.0 cm or left atrial area \u226520cm2 or left atrial volume index \\>29 ml/m2) within the last 24 months.\n\n   or Preserved LV systolic function (LVEF \u226550%) with left ventricular hypertrophy (2-dimensional measurement of end-diastolic interventricular septal diameter \u22651.2cm or end-diastolic left ventricular posterior wall diameter \u22651.2cm) within the last 24 months.\n\n   or Preserved LV systolic function (LVEF \u226550%) with diastolic dysfunction (septal e' \\<7cm/sec or lateral e' \\<10cm/sec or average E/e' \u226515) within the last 24 months.\n6. New York Heart Association Class II-IV at screening.\n7. Kansas City Cardiomyopathy clinical summary score \\<85 at screening.\n\nExclusion Criteria:\n\n1. Cardiac surgery (coronary artery bypass graft or valve replacement), type 1 myocardial infarction, implantation of cardiac device (including biventricular pacemaker) or cardiac mechanical support implantation within 1 month of screening, or between screening and randomisation, or planned during the trial.\n2. End-stage heart failure requiring left ventricular assist devices, intra-aortic balloon pump, or any type of mechanical support at the time of randomisation.\n3. Documented primary severe valvular heart disease, amyloidosis or hypertrophic cardiomyopathy as principal cause of heart failure as judged by the local investigator.\n4. Respiratory disease thought to be the primary cause of dyspnoea as assessed by the local investigator.\n5. Chronic kidney disease with estimated glomerular filtration rate \\<25ml/min/1.73m2 at screening.\n6. Moderate or severe hepatic impairment (e.g. Child-Pugh B and C) at screening as judged by the local investigator.\n7. Use of sotagliflozin or any SGLT2 inhibitor within 1 month of screening or between screening and randomisation.\n8. Previous hypersensitivity/intolerance to SGLT2 inhibitors.\n9. Presence of malignancy with expected life expectancy \\<1 year at screening.\n10. Severe hypoglycaemia (hospitalisation for hypoglycaemia or episode requiring external assistance to treat) within 1 month prior to screening or between screening and randomisation.\n11. One episode of diabetic ketoacidosis or nonketotic hyperosmolar state within 1 month of screening or between screening and randomisation, or \u22652 diabetic ketoacidosis or nonketotic hyperosmolar state events within 6 months of screening.\n12. Pregnant or lactating women.\n13. Women of childbearing age or male partners of women of childbearing age and not practicing an acceptable method of birth control, see section 8.11\n14. On a ketogenic diet.\n15. Unwilling/unable to share glucose and ketone monitoring data.\n16. Use of any investigational drugs within five times of the elimination half-life after the last dose or within 30 days, whichever is longer. Current enrolment in non-interventional, observational studies will be allowed.",
+   "min_age": "18 Years",
+   "max_age": "84 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06435156",
+   "site_count": 17,
+   "nearest_site": "Guy's Hospital, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07193446",
+   "title": "Optimising the Delivery of Diabetes Distress Informed Care for Its Prevention, Detection, and Management in Adults With Type 1 Diabetes: a Feasibility Study (D-stress Study)",
+   "conditions": [
+    "Diabetes Type 1"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "Up to one in two adults with type 1 diabetes find living with and managing diabetes to be emotionally challenging. This 'emotional side' of diabetes - feeling worried, frustrated, overwhelmed, sad, burnt-out - is called diabetes distress. It affects people's quality of life and can hinder them from managing their diabetes as well as they can.\n\nIn the UK, the NHS needs to better understand how to best support people feeling emotionally burdened by diabetes. So, we have worked with diabetes distress specialists around the world to develop an NHS pathway to care for diabetes distress. This pathway to care involves training diabetes teams to recognise, assess and talk about diabetes distress at routine appointments. If people have a high diabetes distress level, they may be able to take part in an online group program to help them manage their type 1 diabetes and emotions. The feasibility study will test this pathway to care with people with type 1 diabetes in the NHS setting.",
+   "criteria": "Inclusion Criteria:\n\nAdults with type 1 diabetes\n\n* People aged 18 years old and older\n* With a T1DM diagnosis of more than one year\n* Who used a Continuous Glucose Monitoring device 3 months prior to trial entry\n\nHealth care professionals\n\n* Members of the multidisciplinary diabetes team\n* Who would like and be able to undertake training in Enhanced Usual Care (EUC)\n\nFamily or friend\n\n* People aged 18 years or older\n* Is involved with the care of the participant\n* The participant has consented to the family member or friend to be involved in the study\n\nREDUCE Facilitators\n\n\u2022 Eligibility as per the role specification in Section 6.2.2 of study Protocol\n\nExclusion Criteria:\n\nAdults with type 1 diabetes\n\n* Exclusion criteria will include those adults diagnosed less than one year ago. This is because the first 12 months following a diagnosis of T1DM is a period of unique stress due to the diagnosis, the acute onset, and requirement to learn complex new skills. Additionally, due to the honeymoon period, which can typically last up to a year, there is variety in the physiological trajectory which might have an impact that would be difficult to measure and account for in this study(Soko\u0142owska, Chobot et al. 2016).\n* Women who are pregnant. This is because the additional burdens and anxieties this population is confronted with may risk confounding the trial findings\n* Exclusion of adults with current mental health diagnoses with current symptoms (e.g. psychosis or substance abuse or severe depression), will be evaluated and determined on a case-by-case basis by clinical care teams.\n\nHealth care professionals \u2022 People who are unwilling or unable to take on additional workload associated with D-stress e-learning and delivery of Enhanced Usual Care.\n\nFamily or friend\n\n\u2022 Participant with type 1 diabetes has not given consent for a family member or friend to participate in the study\n\nREDUCE Facilitators\n\n* \u2022 Professional accreditation with one of the following professional bodies: Nursing \\& Midwifery Council, Health \\& Care Professionals Council, British Association for Counselling \\& Psychotherapy, and UK Council for Psychotherapy.\n* Professional or personal understanding of Type 1 diabetes\n* Professional or personal understanding of NHS diabetes care and guidelines\n* Professional or personal understanding of diabetes distress\n* Professional understanding of mental and emotional health\n* Professional experience of in-person and/or online group facilitation especially in managing diverse needs within a group and the expression of strong emotions\n* Willingness to be a research participant",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07193446",
+   "site_count": 3,
+   "nearest_site": "Guy's and St Thomas' Hospitals NHS Trust, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07776509",
+   "title": "A Study to Evaluate Effect of AZD6234 as an Adjunct to Incretin-based Therapies in Adult Participants With Obesity or Overweight With Weight-related Comorbidity With or Without Type 2 Diabetes Mellitus",
+   "conditions": [
+    "Obesity or Overweight",
+    "Weight-Related Comorbidity",
+    "With/Without Diabetes Mellitus, Type 2"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity. Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment.",
+   "criteria": "Inclusion Criteria:\n\n* Males \\& females (inclusive of all gender identities) age \u226518 years\n* BMI \u2265 30 kg/m2 OR BMI \u2265 27 kg/m2 with at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence\n* For participants with T2DM only:\n\n  * Diagnosed with T2DM \u2265 90 days prior to Screening\n  * HbA1c value at Screening of \u22656.0% (42 mmol/mol) and \u22649.0% (75 mmol/mol) managed with diet and exercise alone or with a stable dose of any oral glycaemic-lowering agent and/or incretin-based medication\n* Receiving a stable dose of incretin- based medications at a dose level that is sufficient for chronic weight management for at least 3 months prior to Screening and Randomisation.\n* Stable body weight (\u2264 3% body weight change) for at least 3 months prior to Randomisation\n* History of at least one self-reported unsuccessful attempt to lose body weight in their lifetime\n\nExclusion Criteria:\n\n* Obesity primarily caused by other endocrine disorders\n* Type 1 diabetes mellitus\n* Significant hepatobiliary disease and/or any of the following results at Screening:\n\n  * ALT \u2265 3.0 \u00d7 ULN\n  * AST \u2265 3.0 \u00d7 ULN\n  * TBL \\> 1.5 \u00d7 ULN (except for cases of known Gilbert's Syndrome)\n* Use of insulin therapy for T2DM within 3 months prior to screening",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07776509",
+   "site_count": 56,
+   "nearest_site": "Research Site, Chippenham, United Kingdom",
+   "distance_km": 138
+  },
+  {
+   "nct_id": "NCT07828626",
+   "title": "Benefits of Retained Insulin for Good Health",
+   "conditions": [
+    "Diabetes (Insulin-requiring, Type 1 or Type 2)",
+    "Diabetes",
+    "Diabetes (DM)",
+    "Type 1 Diabetes (T1D)"
+   ],
+   "phases": [],
+   "summary": "The purpose of this research is to understand the impact of retained endogenous insulin (as measured by C-peptide) on quality of life and related outcomes in people living with insulin treated diabetes, and, in those living with type 1 diabetes, to determine the pragmatic and non-pragmatic C-peptide measures which have the strongest association with clinical benefit (including repeated home samples and derived measures of beta cell function). The investigators will do this in two ways:\n\nFirstly, the investigators will extend a large existing prospective study of new adult onset diabetes (Getting the Right Classification and Treatment From Diagnosis in Adults With Diabetes (StartRight)) https://clinicaltrials.gov/ct2/show/NCT03737799) which has followed 1800 participants for median 4 years from diabetes diagnosis. Participants with insulin treated diabetes will be invited to take part in a further research visit remotely or face to face. The investigators will assess the longitudinal relationship between C-peptide and the available quality of life, mental health status and healthcare utilisation measures over up to 9 years from diabetes diagnosis and assess additional measures in cross sectional analysis.\n\nIn the second part of this research, the investigators will utilise cohorts of over 2500 participants with type 1 diabetes, measured C-peptide and consent to recontact to recruit 200 participants with a range of C-peptide. Eligible participants with C-peptide measured in cli",
+   "criteria": "ARM 1\n\nInclusion Criteria:\n\n* Previously recruited to the StartRight study (NCT03737799) with consent to be contacted for further research\n* Clinical diagnosis of diabetes \\& Insulin treated\n* Able and willing to provide informed consent/assent.\n* Aged 18 years or older.\n\nARM 2\n\nInclusion Criteria:\n\n* Clinical diagnosis of Type 1 diabetes\n* Known C-peptide, measured as part of previous research or as part of diabetes clinical care OR Where C-peptide is not measured, participant must be within 7 years of diagnosis and have at least 1 positive islet antibody, measured at any time since diabetes diagnosis.\n* Where measured C-peptide is \\>600pmol/L, previous positive islet autoantibodies.\n* Able and willing to provide informed consent\n* Aged 18 years or older\n\nExclusion Criteria:\n\n\\- Renal failure defined by eGFR \\<30mL/min/1.73 m\u00b2",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07828626",
+   "site_count": 4,
+   "nearest_site": "D1 Wolfson Centre Research and Development, Bath, United Kingdom",
+   "distance_km": 156
+  },
+  {
+   "nct_id": "NCT04786262",
+   "title": "A Safety, Tolerability, and Efficacy Study of VX-880 and VX-017 in Participants With Type 1 Diabetes",
+   "conditions": [
+    "Diabetes Mellitus, Type 1",
+    "Impaired Hypoglycemic Awareness",
+    "Severe Hypoglycemia"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+   "criteria": "Key Inclusion Criteria:\n\n* Clinical history of T1D with \\>=5 years of duration of insulin dependence\n* At least two episodes of documented severe hypoglycemia in the 12 months prior to enrollment\n* Stable diabetic treatment\n* Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study\n\nKey Exclusion Criteria:\n\n-Prior islet cell transplant, organ transplant, or cell therapy\n\nOther protocol-defined Inclusion/Exclusion criteria may apply",
+   "min_age": "18 Years",
+   "max_age": "65 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT04786262",
+   "site_count": 26,
+   "nearest_site": "Cardiovascular, Metabolic Medicine and Sciences, King's College London, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT05663515",
+   "title": "A Pan-European Post-Authorisation Safety Study: Risk of Pancreatic Cancer Among Type 2 Diabetes Patients Who Initiated Exenatide as Compared With Those Who Initiated Other Non-Glucagon-Like Peptide 1 Receptor Agonists Based Glucose Lowering Drugs",
+   "conditions": [
+    "Pancreatic Cancer"
+   ],
+   "phases": [],
+   "summary": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs). Study data will be collected from secondary data sources across 7 European countries. The study will be conducted as a multi-country, long-term, retrospective, observational database study. Initiators of exenatide will be matched to initiators of non-GLP-1 RA based GLDs (comparator group) based on propensity score and calendar period of study entry. All analyses for pancreatic cancer will be conducted in the matched study population using an \"intention-to-treat\" approach. The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden). Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included. Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources. The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
+   "criteria": "For inclusion in either exposure group, all of the following inclusion criteria must be fulfilled:\n\n1. Aged 18 years or older at the index date\n2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date\n3. A diagnosis of T2DM on index date or prior to index date\n\nFor inclusion in the overall exenatide exposure group, the following criterion must be fulfilled:\n\n1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.\n\n   For inclusion in the BYDUREON/ BYDUREON BCise exposure group, for the analyses of the secondary objective, the criterion a) is substituted with criterion b):\n2. One incident prescription (or incident dispensed prescription) for BYDUREON/ BYDUREON BCise between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.\n\n   For inclusion in the comparator group, the following criterion must be fulfilled:\n3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.\n\nPatients are not eligible for any of the study population groups if they fulfil any of the following exclusion criteria:\n\n1. A diagnosis of type 1 diabetes mellitus (T1DM) on index date or a diagnosis of T1DM during the baseline period that is not succeeded by a T2DM diagnosis during the remaining part of the baseline period.\n2. A diagnosis of gestational diabetes during the baseline period or on index date.\n3. A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.\n4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.\n5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.\n6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.\n7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+   "min_age": "18 Years",
+   "max_age": "99 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT05663515",
+   "site_count": 8,
+   "nearest_site": "Research Site, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07222137",
+   "title": "A Study of Baricitinib (LY3009104) for the Delay of Stage 3 Type 1 Diabetes in At-Risk Children and Adults",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The purpose of this study is to find out if baricitinib can delay the onset of clinical type 1 diabetes (T1D) in people who are at high risk to develop T1D. Participation in the study will last up to approximately 5 years.",
+   "criteria": "Inclusion Criteria:\n\n* Have a history of at least one documented occasion of at least two diabetes-related autoantibodies, AND one occasion of at least two diabetes-related autoantibodies obtained at screening or prescreening\n* Have Stage 1b or Stage 2 type 1 diabetes\n* Have a body weight of \u22658 kilograms (kg) (18 pounds) at screening\n\nExclusion Criteria:\n\n* Have any other type of diabetes\n* Have uncontrolled high blood pressure\n* Have had a heart attack, heart disease, stroke, or heart failure\n* Have a history or high risk of venous thromboembolism, lymphoproliferative disease or malignancy\n* Have a current or recent clinically serious infection",
+   "min_age": "1 Year",
+   "max_age": "35 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07222137",
+   "site_count": 97,
+   "nearest_site": "Royal London Hospital, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06782568",
+   "title": "Avoidance of Insulin-induced Lipohypertophy in People With Diabetes Using Ultrasound Scanning Within Diabetes Clinics",
+   "conditions": [
+    "Type 1 Diabetes (T1D)",
+    "Type 2 Diabetes, Insulin Requiring"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "Diabetes is a common long-term health condition globally. Type 1 diabetes requires insulin treatment right from diagnosis. Similarly, many living with type 2 diabetes eventually require insulin injections as the condition progresses. A common but often underappreciated complication associated with insulin use is the formation of fatty tissue at injection sites, known as \"Lipos,\" a shorthand for \"Lipohypertrophy.\" These Lipos can interfere with insulin absorption, leading to an altered insulin action profile. This results in glucose fluctuations increasing the risk of both high and low glucose levels.\n\nIn current medical practice, Lipos are assessed through clinical examination, specifically by physically palpating the injection sites. Research indicates that approximately 40% of insulin-treated individuals may have Lipos. However, manual palpation can often overlook these fatty deposits. Ultrasound scanning (USS) presents a more effective method for detecting Lipos. Studies that have employed ultrasound scanning have reported a much higher prevalence, reaching up to 86%.\n\nThe primary goal of this study is to ascertain whether the avoidance of ultrasound-identified Lipos can improve glucose regulation. The focus will be on individuals using continuous glucose monitoring who exhibit high glucose fluctuations and less time within their target range. By focusing on this population, the chances of identifying those with Lipos will increase.\n\nParticipants will undergo a clinical ex",
+   "criteria": "Inclusion Criteria:\n\n* Age 18 years and above\n* Any type of diabetes of at least 1-year duration managed with multiple daily injections (MDI \\[ie separate rapid-acting and basal insulin injections\\]) or insulin pump therapy (CSII)\n* Currently using any form of continuous glucose monitoring (CGM) with use \\>70% in the last 4 weeks\n* No anticipated changes to diabetes treatment in the next 6 months such as introduction of novel agents like GLP-1, SGLT2 or introduction (Tupe 2 diabetes) or AID (Type 1 diabetes)\n* Coefficient of variation (CV) of CGM glucose \\>36% and Time in the range between 3.9 to 10.0 mmol/l is \\<70%\n* The participant is willing and able to implement the study requirements and undergo two ultrasound scans of the insulin injection sites\n* Participants is able understand English sufficiently for safe study conduct\n\nExclusion Criteria:\n\n* Any other physical disease or people with known severe mental illness that are likely to interfere with the normal conduct of the study and interpretation of the study results as judged by the investigator\n* Known to have any form of lipodystrophy disorder either primary or secondary to other medical conditions\n* Dercum's disease\n* Women who are pregnant or planning pregnancy\n* The participant has an active major life-threatening illness limiting the participants life-expectancy to \\<6 months\n* Estimated Glomerular Filtration Rate (e-GFR) \\< 25",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06782568",
+   "site_count": 1,
+   "nearest_site": "Imperial College Healthcare NHS Trust, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06325202",
+   "title": "Closed Loop and Education for Hypoglycemia Awareness Restoration",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "The purpose of the CLEAR study is to determine the effect on counterregulatory responses (CRR) of intervening (by attempting to strictly avoid hypoglycemia) to improve awareness of hypoglycemic symptoms among adults with type 1 diabetes (T1D) who have impaired awareness of hypoglycemia (IAH). IAH affects 20-25% of adults with T1D, and rises with increasing duration of T1D.",
+   "criteria": "Inclusion Criteria:\n\n* Clinical diagnosis of type 1 diabetes\n* Gold Score or Clarke Score \u2265 4 (highly associated with IAH)\n* Random non-fasting C-peptide \\< 200 pmol/L\n* Diabetes duration \u2265 10 years\n* HbA1c \\< 10.5%\n* Total Daily Insulin Dose of \\< 1 unit/kg\n* Ability to read and speak English (because validated non-English versions of the cognitive tests and the educational interventions are not available)\n\nExclusion Criteria:\n\n* Medical conditions that limit participation in study activities, as determined by the PI (including but not limited to cognitive dysfunction, reduced hearing, reduced vision, cancer under active treatment, untreated angina, organ failure)\n* Active alcohol or drug abuse (as defined by DSM criteria of either 1) recurrent use of alcohol/drugs resulting in a failure to fulfill major role obligations at work, school, or home, 2) recurrent alcohol/drug use in situations in which it is physically hazardous, or 3) recurrent alcohol or drug-related legal problems)\n* Social determinants of health that limit participation in study activities, as determined by the PI (including but not limited to homelessness, food insecurity, inadequate social support)\n* Seizure disorder unrelated to hypoglycemia associated seizures, unless documented seizure-free for \\>12 months and on a stable regimen of anti-convulsant therapy\n* Skin conditions that would preclude the use of a CGM\n* Super-physiologic exposure to steroids within one month of enrollment\n* eGFR \\< 45 mL/min/1.73 m2\n* History of bariatric surgery that irreversibly alters gut innervation and structure\n* Hyper- or hypokalemia (serum potassium \\>5.5 or \\<3.5 mmol/L)\\*\n* Hemoglobin \\< 10 g/dL\\*\n* Medical condition that requires intermittent or continuous use of glucocorticoids at greater than physiological replacement doses\n* Pregnancy, plan for pregnancy, or breast feeding\n* Abnormal thyroid function tests of clinical significance, as determined by PI\\*\n* Liver transaminases \\> 3 times the upper limit of normal\\*\n* Hospitalization for mental illness in last year\n* History of adrenalectomy\n\n  * At discretion of the PI, laboratory tests may be repeated once. If the participant is not eligible after the second attempt, then the participant. The participant may be screened again.",
+   "min_age": "18 Years",
+   "max_age": "75 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06325202",
+   "site_count": 8,
+   "nearest_site": "University of Leicester, Leicester, United Kingdom",
+   "distance_km": 143
+  },
+  {
+   "nct_id": "NCT05754567",
+   "title": "CONCEPTT Kids International Neurodevelopmental Outcomes Among Offspring of Women With Type 1 Diabetes",
+   "conditions": [
+    "Neurocognitive Disorders"
+   ],
+   "phases": [],
+   "summary": "Neurodevelopmental Outcomes among Offspring of women with Type 1 Diabetes: A Follow up Study of the CONCEPTT Randomized Control Trial (CONCEPTT Kids International). An international, multicentre prospective cohort study of child and mother pairs. The potential number of recruits is 225 and the main inclusion criteria is child's mother who participated in the CONCEPTT Trial.",
+   "criteria": "Inclusion Criteria:\n\n* Children of women who participated in the CONCEPTT trial at selected recruiting sites\n\nExclusion Criteria:\n\n* NA",
+   "min_age": "6 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT05754567",
+   "site_count": 9,
+   "nearest_site": "Ipswich Hospital NHS Trust, Ipswich, United Kingdom",
+   "distance_km": 107
+  },
+  {
+   "nct_id": "NCT05142189",
+   "title": "Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in Combinations in Patients With Advanced Non-small Cell Lung Cancer",
+   "conditions": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "phases": [
+    "PHASE1"
+   ],
+   "summary": "This first-in-human (FIH) study for BNT116 aims to establish the safety profile and a safe dose for BNT116 monotherapy as well as for BNT116 in combination with approved medicinal products and/or in combination with investigational medicinal products (IMPs) including, but not limited to, cemiplimab, docetaxel, carboplatin, paclitaxel, osimertinib, anaplastic lymphoma kinase (ALK) tyrosine kinase inhibitors (TKIs), rearranged during transfection (RET) TKIs, BNT316 (an anti-cytotoxic T-lymphocyte-associated protein 4 \\[CTLA-4\\] antibody), an anti-B7-H3 antibody conjugated to a topoisomerase I inhibitor, an anti-human epidermal growth factor receptor 3 (HER3) antibody conjugated to a topoisomerase I inhibitor or pumitamig (also known as BNT327 or PM8002, a bispecific antibody for programmed death ligand 1 \\[PD-L1\\] and vascular endothelial growth factor A \\[VEGF-A\\]) in participants with non-small cell lung cancer (NSCLC).\n\nThe study will comprise several cohorts for dose confirmation in monotherapy as well as in combinations of BNT116 as mentioned above.\n\nThe study will enroll participants with NSCLC in advanced or metastatic stage in Cohorts 1 to 4 and Cohorts 7 to 10, unresectable NSCLC Stage III in Cohorts 5 and 11, resectable NSCLC of Stage II and III in Cohort 6, advanced/metastatic epidermal growth factor receptor (EGFR)-mutant NSCLC in Cohort EGFR, and advanced/metastatic ALK rearranged or RET rearranged NSCLC in Cohort ALK/RET.\n\nCohort EGFR and Cohort ALK/RET will enrol",
+   "criteria": "Key Inclusion Criteria:\n\n* Participants must have histologically confirmed NSCLC and measurable disease by RECIST v1.1. Note: Participants in Cohorts 1, 5 and 11 as well as in Cohorts EGFR and ALK/RET do not have to present with measurable disease.\n\n  1. Participants must present with unresectable Stage III or metastatic Stage IV NSCLC by American Joint Commission on Cancer (AJCC) Cancer Staging Manual, Eighth Edition.\n\n     EXCEPT\n  2. Participants in Cohorts 5 and 11 must present with unresectable Stage III NSCLC by AJCC Cancer Staging Manual, Eighth Edition before receiving pre-study chemoradiotherapy.\n  3. Participants in Cohort 6 with the initial diagnosis of resectable Stage II and Stage III NSCLC by AJCC Cancer Staging Manual, Eighth Edition.\n* Participants in Cohorts 2, 4, 5, 6, 10 and 11 must be able to tolerate (additional) anti-PD-1 therapy (i.e., did not permanently discontinue anti-programmed death protein 1 \\[PD-1\\] / PD-L1\\] therapy due to toxicity).\n* Participants must have an Eastern Cooperative Oncology Group performance status (ECOG-PS) less than or equal to (\\<=) 1, except for participants in Cohorts 1, 4, 5, 10 and 11 who are eligible with an ECOG-PS of 0-2.\n\nCohort-specific inclusion criteria:\n\nCohort 1:\n\n* Participants' prior therapy must have included at least a PD-1/PD-L1 inhibitor and a platinum-based chemotherapy regimen as well as one other line of systemic therapy (except if a participant is not candidate for a platinum-based chemotherapy and/or PD-1/PD-L1 inhibitor and/or another line of systemic therapy). Note: Participants newly enrolled in Cohort 1B under protocol v 5.0 and subsequent versions of the protocol must consent to mandatory blood sampling for peripheral blood mononuclear cells (PBMCs).\n* Participants who are to start cemiplimab at Cycle 3 must present with PD-L1 expression of tumor proportion score (TPS) greater than or equal to (\\>=) 1% in tumor cells (as determined locally).\n\nCohort 2:\n\n* Participants must present with PD-L1 expression of TPS \\>= 50% in tumor cells (as determined locally prior to inclusion in this study).\n* Participants must present with progressive disease either\n\n  1. in the advanced or metastasized stage of NSCLC: while on a PD-1/PD-L1 inhibitor therapy or within 6 months of termination of this treatment as first-line treatment. Or\n  2. be refractory to ongoing adjuvant therapy/maintenance treatment after CRT with a PD-1/PD-L1 inhibitor that has been given for at least 3 months in monotherapy (i.e., after an initial combination therapy) before being enrolled into this study.\n\nCohort 3:\n\n* Participants' prior therapy must have included at least a PD-1/PD-L1 inhibitor and a platinum-based chemotherapy regimen (except if a participant is not candidate for a platinum-based chemotherapy and/or PD-1/PD-L1 inhibitor).\n* Participants must present with progressive disease.\n\nCohort 4:\n\n* Participants who are not candidates for chemotherapy as first-line treatment for the advanced or metastasized stage of NSCLC may be enrolled if presenting with PD-L1 expression: TPS \\>= 1% in tumor cells (as determined locally).\n\nCohort 5:\n\n* Participants' NSCLC must have been considered unresectable due to participant's condition and/or tumor-related factors and the participants must have undergone chemoradiotherapy before entering the study.\n\nCohort 6:\n\n* Participants' NSCLC must be considered technically and medically resectable.\n* Participants must be considered eligible for neo-adjuvant treatment.\n\nCohort 7:\n\n* Participants' prior therapy must have included at least a PD-1/PD-L1 inhibitor and a platinum-based chemotherapy regimen (except if a participant is not a candidate for a platinum-based chemotherapy and/or PD-1/PD-L1 inhibitor). Note 1: Participants may have received prior therapy targeting CTLA-4, lymphocyte-activation gene 3 (LAG-3), T cell immunoglobulin and immunoreceptor tyrosine-based inhibitory motif \\[ITIM\\] domain (TIGIT), VEGF or VEGF receptor (VEGFR) inhibitor as monotherapy or part of a combination therapy. Note 2: If the participants' prior therapies included a CTLA-4 inhibitor, the participant must be able to tolerate (additional) treatment with the CTLA-4 inhibitor.\n* Participants must present with progressive disease at study enrollment.\n* Participants must consent to mandatory blood sampling for PBMCs.\n\nCohorts 8 \\& 9:\n\n* Participants' prior therapy must have included at least a PD-1/PD-L1 inhibitor and a platinum-based chemotherapy regimen (except if a participant is not a candidate for a platinum-based chemotherapy and/or PD-1/PD-L1 inhibitor).\n* Participants must present with progressive disease at study enrollment.\n\nCohort 10:\n\n* Participants who are not candidates for chemotherapy as first-line treatment for the advanced or metastasized stage of NSCLC may be enrolled.\n\nCohort 11:\n\n* Participants' NSCLC must have been considered unresectable due to participants condition and/or tumor related factors and the participants must have undergone chemoradiotherapy before entering the study.\n\nCohort EGFR (will enroll only at selected sites in the US):\n\n* Participants' NSCLC must have classical EGFR mutations, i.e., ex19Del or L858R.\n* Participants must have ongoing treatment with osimertinib.\n\nCohort ALK/RET (will enroll only at selected sites in the US):\n\n* Participants' NSCLC must have ALK rearrangement or RET rearrangement.\n* Participants must have ongoing treatment with a standard of care ALK TKI or RET TKI.\n\nKey Exclusion Criteria:\n\n* Ongoing active systemic treatment against NSCLC.\n* Presence of a driver mutation for which approved target therapies are available except if the participant is not a candidate for the respective targeted therapy. EXCEPT participants in Cohort EGFR and Cohort ALK/RET.\n* Ongoing or recent evidence (within the last 5 years) of significant autoimmune disease that required treatment with systemic immunosuppressive treatments which may suggest risk for immune-related adverse events. Note: Participants with autoimmune-related hyperthyroidism, autoimmune-related hypothyroidism who are in remission, or on a stable dose of thyroid-replacement hormone, vitiligo, or psoriasis may be included.\n* Current evidence of new or growing brain or spinal metastases during screening. Participants with leptomeningeal disease are excluded. Participants with known brain or spinal metastases may be eligible for all Cohorts, except for Cohorts 5, 6 and 11, if they:\n* had radiotherapy or another appropriate therapy for the brain or spinal metastases, AND\n* have no neurological symptoms that can be attributed to the current brain lesions, AND\n* have stable brain or spinal disease on the computed tomography (CT) or magnetic resonance imaging (MRI) scan within 4 weeks before signing the informed consent (confirmed by stable lesions on two scans at least 4 weeks apart), AND\n* do not require steroid therapy for the treatment of brain or spinal metastases within 14 days before the first dose of study treatment. Note: Spinal bone metastases (that is, of the vertebrae) are allowed, unless imminent fracture or cord compression is anticipated.\n* Systemic immune suppression:\n* Current use of chronic systemic steroid medication (\\<= 5 mg/day prednisolone equivalent is allowed); participants using physiological replacement doses of prednisone for adrenal or pituitary insufficiency are eligible. Note: Steroid medication given for supportive or prophylactic reasons during CRT for participants in Cohorts 5 and 11 needs to be tapered to \\<= 5 mg/day prednisolone equivalent at latest on the day before the study treatment starts.\n* Other clinically relevant systemic immune suppression within the last 3 months before study enrollment.\n* Known history of seropositivity for human immunodeficiency virus (HIV) with cluster of differentiation 4 (CD4)+ T-cell (CD4+) counts less than (\\<) 350 cells/microlitre (mcL) and with a history of acquired immunodeficiency syndrome (AIDS)-defining opportunistic infe",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT05142189",
+   "site_count": 42,
+   "nearest_site": "Guy's and St Thomas NHS Foundation Trust, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07354971",
+   "title": "IMMUNO-FIT Observational Study",
+   "conditions": [
+    "Neoplasms",
+    "Immunotherapy",
+    "Physical Fitness",
+    "Quality of Life",
+    "Drug-Related Side Effects and Adverse Reactions"
+   ],
+   "phases": [],
+   "summary": "This observational study will investigate how immunotherapy affects physical fitness, quality of life, and treatment tolerance in adults with solid cancers. Immunotherapy can cause a range of side effects that impact daily functioning and may lead to treatment delays or early discontinuation. Physical fitness may influence how well patients cope with treatment, yet little is known about how fitness changes during immunotherapy or whether baseline fitness is linked to outcomes.\n\nParticipants will complete fitness testing using cardiopulmonary exercise testing (CPET) and quality-of-life questionnaires before starting immunotherapy and again 12 weeks later. Blood samples will also be taken, and long-term outcomes including survival, disease progression, and quality of life will be followed for up to 24 months. All cancer treatment will remain standard of care.\n\nA small number of participants will be invited to take part in an optional research biopsy at week 12 to explore how physical fitness relates to changes in the tumour's immune environment.\n\nThe study will help researchers understand natural changes in fitness during immunotherapy, identify whether baseline fitness is associated with treatment tolerance or outcomes, and generate information needed to design future trials testing exercise-based interventions during immunotherapy.",
+   "criteria": "Inclusion Criteria:\n\n* Age \u226518 years\n* Histologically confirmed solid malignancy\n* Receiving immune checkpoint inhibitors in one of the following settings:\n\n  * Adjuvant: Single-agent anti-PD-1, anti-PD-L1, or anti-CTLA-4\n  * Metastatic/Palliative: Single-agent or dual-agent anti-PD-1, anti-PD-L1, or anti-CTLA-4\n* ECOG Performance Status 0-2\n* Able to perform cardiopulmonary exercise testing\n* Able to provide written informed consent\n* Willing and able to comply with study procedures and follow-up schedule\n\nExclusion Criteria:\n\n* Age \\<18 years\n* Prior systemic anti-cancer immunotherapy for unresectable or metastatic disease, EXCEPT:\n* Prior adjuvant or neoadjuvant immunotherapy if all treatment-related adverse events have returned to baseline or stabilized\n* Prior anti-PD-1, anti-PD-L1, or anti-CTLA-4 therapy with at least 6 months since last dose and date of disease recurrence\n* Absolute contraindications to cardiopulmonary exercise testing:\n* Acute myocardial infarction within 6 weeks\n* Unstable angina\n* Uncontrolled cardiac arrhythmias causing symptoms or hemodynamic compromise\n* Active endocarditis\n* Symptomatic severe aortic stenosis\n* Uncontrolled heart failure\n* Acute pulmonary embolism or pulmonary infarction\n* Acute myocarditis or pericarditis\n* Suspected or known dissecting aneurysm\n* Acute systemic infection\n* Inability to perform cardiopulmonary exercise testing (e.g., severe lower limb dysfunction, severe peripheral vascular disease)\n* Inability to provide informed consent\n* Currently enrolled in another interventional clinical trial that would confound study outcomes\n\nADDITIONAL EXCLUSION CRITERIA FOR RESEARCH BIOPSY SUB-STUDY:\n\n* Severe cardiopulmonary disease precluding safe sedation (for endoscopic biopsies)\n* Suspected bowel obstruction or perforation (for gastrointestinal biopsies)\n* Uncorrectable severe coagulopathy (INR \\>1.5, platelet count \\<50,000/\u00b5L)\n* Severe portal hypertension with high-risk varices (for upper endoscopy)\n* Lesion inaccessible for safe biopsy as determined by a performing clinician",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07354971",
+   "site_count": 1,
+   "nearest_site": "University Hospital Southampton NHS Foundation Trust, Southampton, United Kingdom",
+   "distance_km": 111
+  },
+  {
+   "nct_id": "NCT07125365",
+   "title": "UK Islet Autoantibody Registry",
+   "conditions": [
+    "Type 1 Diabetes (T1D)",
+    "Registry",
+    "Pre-diabetes",
+    "Screening"
+   ],
+   "phases": [],
+   "summary": "Type 1 diabetes (T1D) is a life-long condition where the immune system destroys part of the body (the pancreas) which makes the chemical, insulin. Insulin is needed to control blood sugar levels. Treatment involves life-long insulin replacement by injection or insulin pump.\n\nPrevious research has shown that the development of T1D occurs through different stages. This starts with a phase where there are no symptoms, which can last months or years, before symptoms of T1D develop and a person becomes unwell. The risk of developing T1D increases with presence of markers in the blood called islet autoantibodies. The risk of developing T1D increases with presence of markers in the blood called islet autoantibodies (IAb). Children with two or more IAb have an 80-90% chance of developing T1D within 15 years. It is almost certain that they will develop the condition in their lifetime. Children with only one IAb have a much lower risk of developing T1D (around 15%). Less is understood about the natural history of being IAb positive in adults, and the investigators hope this study will help them understand more.\n\nThe aim of the research is to understand what it is like to live with being at risk of T1D, what information and support people need, and whether they use NHS services more than others, for example due to being anxious about developing T1D. The investigators will work with the public and patient involvement group using information from the research and, with the charity Diabete",
+   "criteria": "Inclusion Criteria:\n\n* Male or female, aged 6 months - 70 years\n* IAb positive (\u2265 1) to any of the following: insulin/GAD/IA2/ZnT8, confirmed in a reference laboratory.\n* Participant is willing and able to give informed consent for participation in the study (\u2265 16 years old), or for \\< 16 years, parental/guardian consent (plus assent, where appropriate)\n* Living in the UK\n* For ADDRESS-2 participants only: have taken part in a blood draw as part of ADDRESS-2\n* For the qualitative interviews: Have been living with (or is a parent/guardian of a child who has been living with) a positive IAb result for \u2265 6 months.\n\nExclusion Criteria:\n\n* Ongoing subcutaneous insulin requirement",
+   "min_age": "6 Months",
+   "max_age": "70 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07125365",
+   "site_count": 1,
+   "nearest_site": "University of Oxford, Oxford, United Kingdom",
+   "distance_km": 82
+  },
+  {
+   "nct_id": "NCT07251257",
+   "title": "The Seafarers' Continuous Glucose Monitoring Systems Study",
+   "conditions": [
+    "Insulin Dependent Diabetes"
+   ],
+   "phases": [],
+   "summary": "People with diabetes sometimes consider that they are subjected to unfair discrimination in the occupational or work environment. These include safety-critical activities, such as operating machinery and driving 1-3. Some occupations preclude the use of medications that lower blood glucose, particularly insulin. Safety regulators, occupational health physicians and national organisations frequently have to balance the competing priorities of individual rights against public safety.\n\nModern treatment, with advances in insulin therapy and glucose monitoring, combined with rigorous clinical assessment and review, has allowed stereotypical attitudes to be challenged and advocated individual assessment with respect to safety criteria. Along with the UK Driving and Vehicle Licensing Agency (DVLA) and Civil Aviation Authority (CAA), the Maritime and Coastguard Agency (MCA) have accepted that insulin-treated diabetes should not be an absolute contra-indication to partaking in these occupational activities4. However, as the Disability Discrimination Act (1995) recognises that there may be specific employment-related hazards, fitness to work should be assessed on an individual basis. Therefore, each of these transport agencies has established regulatory standards for their respective domains, with the priority of minimising hypoglycaemic incapacitation risks. The CAA, for example, has worked alongside other European countries to use the ARA.MED.330 protocol and require medically certif",
+   "criteria": "Inclusion Criteria:\u2022\n\n* Any ethnicity\n* Seafarers requiring insulin replacement therapy,\n* Holding a valid ML5 or ENG1 certificate\n* Able and willing to wear a Continuous Glucose Monitoring system (GCMS) for 12 months\n* Able and willing to document out of range glucose values and activities in Fishers Watch App a while at sea\n\nExclusion Criteria:\n\n* Outside of the stated age range.\n* Not able to use using a CGM glucose monitoring system for monitoring the glucose levels.",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07251257",
+   "site_count": 1,
+   "nearest_site": "University of Surrey FHMS Nutritional Sciences, Guildford, United Kingdom",
+   "distance_km": 43
+  },
+  {
+   "nct_id": "NCT02973412",
+   "title": "Chronotype of Patients With Diabetes and Effect on Glycaemic Control",
+   "conditions": [
+    "Diabetes Mellitus, Type 1",
+    "Diabetes Mellitus, Type 2"
+   ],
+   "phases": [],
+   "summary": "The aim of this study is to explore the associations between chronotype and glycaemic control, cardiometabolic health and other lifestyle factors.",
+   "criteria": "Inclusion Criteria:\n\n1. Participant is willing and able to give informed consent for participation in the study\n2. T1DM or established T2DM (\\>6months since diagnosis)\n3. Male or Female\n4. Aged 18-75 years inclusive\n5. BMI less than or equal to 45kg/m\u00b2 inclusive\n6. No known sleep disorders except Obstructive Sleep Apnoea (OSA)\n7. On any glucose-lowering therapy (T1DM or T2DM) or lifestyle modification for management of T2DM\n8. Good command of the English language\n\nExclusion Criteria:\n\n1. Participant is unwilling or unable to give informed consent\n2. Anyone without a good command of the English language\n3. Anyone \\<18 years of age and \\>75 years of age\n4. BMI greater than 45 kg/m\u00b2\n5. A regular cannabis user i.e. weekly use\n6. Have a terminal illness\n7. A known sleep disorder that is not OSA\n8. Regular use of the following medicines i.e. Weekly use: (Wakefulness promoting agents Modafinil, Amphetamine derivatives, Methylphenidate; Sedatives including benzodiazepines, Z-drugs (zopiclone, zolpidem \\& zaleplon); Melatonin, including Circadin and melatonin analogues; Clonazepam and other drugs for nocturnal movement disorders).",
+   "min_age": "18 Years",
+   "max_age": "75 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT02973412",
+   "site_count": 1,
+   "nearest_site": "Leicester Diabetes Centre, Leicester General Hospital, Leicester, United Kingdom",
+   "distance_km": 143
+  },
+  {
+   "nct_id": "NCT07222332",
+   "title": "A Study of Baricitinib (LY3009104) to Preserve Beta Cell Function in Children and Adults Newly Diagnosed With Type 1 Diabetes (BARICADE-PRESERVE)",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The purpose of this study is to find out if baricitinib can preserve beta-cell function in participants newly diagnosed with type 1 diabetes. Participation in the study will last about 60 weeks.",
+   "criteria": "Inclusion Criteria:\n\n* Have a new diagnosis of type 1 diabetes within 100 days prior to starting study intervention\n* Have at least one diabetes-related autoantibody found at screening\n* Show signs of remaining beta-cell function\n\n  * stimulated (peak or 90 min) C-peptide \u22650.2 nmol/L (0.6 ng/mL) at screening\n* Weigh at least 8 kilograms (kg) (18 pounds) at screening\n\nExclusion Criteria:\n\n* Have any other type of diabetes including gestational\n* Have uncontrolled high blood pressure\n* Have had a heart attack, heart disease, stroke, or heart failure\n* Have a history or high risk of venous thromboembolism, lymphoproliferative disease or malignancy\n* Have a current or recent clinically serious medical condition or infection",
+   "min_age": "1 Year",
+   "max_age": "35 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07222332",
+   "site_count": 111,
+   "nearest_site": "Addenbrooke's Hospital, Cambridge, United Kingdom",
+   "distance_km": 79
+  },
+  {
+   "nct_id": "NCT07187531",
+   "title": "SAFety and Efficacy of Human Anti-thymocyte ImmunoGlobUlin SAB-142 ARresting Progression of Type 1 Diabetes",
+   "conditions": [
+    "Type 1 Diabetes"
+   ],
+   "phases": [
+    "PHASE2"
+   ],
+   "summary": "This is a Phase 2b, investigator- and participant-blinded, placebo-controlled, parallel-arm study to evaluate the efficacy, safety and tolerability of SAB 142 in patients with Stage 3 New Onset of Type 1 Diabetes (NOT1D).",
+   "criteria": "Inclusion Criteria:\n\n1. Participant and/or appropriate legal guardian for participants below the legal age of consent must have given written informed consent and/or assent according to local, regional and/or country specific guidance before any study-related activities are carried out and must be able to understand the full nature and purpose of the trial, including possible risks and adverse effects. Participants and legal guardians must be capable of providing informed consent and not be incapacitated.\n2. Males and females 15-40 years old at the time of randomisation in Part A. Males and females 5-40 years old\\*, inclusive, at the time of randomisation in Part B.\n3. Weight \u226516.0 kg at time of randomisation. Participants age 18-40 will have a body mass index (BMI) from 16 to 32 (inclusive).\n4. Participant has received a diagnosis of T1D according to American Diabetes Association criteria within 100 days of randomization. For participants who were initially misdiagnosed with Type 2 diabetes, time from misdiagnosis with Type 2 diabetes to randomization is 100 days. Note: Unless previously diagnosed with preclinical (Stage 1 or Stage 2 T1D), participant must have initiated insulin therapy by the time of randomisation. An extension of no more than 14 days is permitted if a participant has planned and/or is required to receive a vaccination within 30 days prior to randomisation or is completing the 10 day CGM period.\n5. Participant has random C-peptide levels of \u22650.2 nmol/L, measured during Screening. One random C-peptide retest during screening period is allowed.\n6. Participant completed all scheduled samples for C-peptide collected during the MMTT test during Screening.\n7. Participant has a positive result on testing for at least one of the following T1D-related autoantibodies during screening:\n\n   * Glutamic acid decarboxylase 65 (GAD65)\n   * Islet antigen 2 (IA-2)\n   * Zinc transporter 8 (ZnT8)\n   * Insulin autoantibodies (if testing within the first 14 days of insulin treatment)\n8. Female participants:\n\n   a. Must be of nonchildbearing potential, i.e., pre-pubertal\\*, surgically sterilised (hysterectomy, bilateral salpingectomy, bilateral oophorectomy) at least 6 weeks before the screening, or postmenopausal (where postmenopausal is defined as no menses for 12 months without an alternative medical cause and a follicle stimulating hormone (FSH) level consistent with postmenopausal status, per local laboratory guidelines), or b. If of childbearing potential, must: i. Have a negative result on a serum (beta human chorionic gonadotropin \\[\u03b2-HCG\\]) at screening and a negative urine \u03b2-HCG pregnancy test prior to study drug administration on Day 1 of both treatment periods.\n\n   ii. Agree not to become pregnant or donate ova from the time of signing the consent form until the end of study visit.\n\n   iii. If not exclusively in a same-sex relationship or abstinent as a committed lifestyle, must agree to use adequate contraception (which is defined as use of a condom by the male partner combined with use of a highly effective method of contraception from the time of signing the consent and for the duration of the study.\n\n   \\* Note: Female participants will be considered to be pre-pubertal (and of nonchildbearing potential) if they have not yet started menstruation. This should also be verified by the parent(s)/guardian(s). If a female participant reaches menarche during the study, then she is to be considered as a woman of childbearing potential from that time forwards, and contraceptive requirements will apply.\n9. Male participants, if not biologically or surgically sterilised, must:\n\n   1. Agree not to donate sperm from the time of signing the consent form until EOS.\n   2. If engaging in sexual intercourse with a female partner who could become pregnant, agree to use adequate contraception (defined as use of a condom combined with use of a highly effective method of contraception from time of signing the consent form until EOS.\n   3. If engaging in sexual intercourse with a female partner who is not of childbearing potential or a same-sex partner, agree to use a condom from signing the consent form until EOS.\n10. Prior to receiving study drug, participant must agree to receive locally, regionally and/or country-specific required age-appropriate immunisations. Participants are advised but not required to comply with the guidelines for immunosuppressed individuals and those with chronic disease (diabetes mellitus) according to current local, regional and/or country- specific guidelines. Note: Vaccines are permitted within the timeframes specified in exclusion criterion #17.\n11. Participant agrees not to receive other forms of experimental treatment from the time of signing informed consent and for the duration of the study, particularly agents that may be immune modulatory in nature and/or stimulate pancreatic \u03b2 cell regeneration or insulin secretion.\n12. Participant has suitable venous access for blood sampling.\n13. Participant is willing and able to comply with all study assessments and adhere to the protocol schedule and restrictions.\n14. Part C: Participant has completed Month 12 assessments for Part A and Part B and meets all applicable eligibility requirements for participation in Part C.\n\nExclusion Criteria:\n\n1. Participant has known allergy, hypersensitivity or moderate to severe allergic reaction including anaphylaxis to natural or recombinant antibodies, biologic treatments, passive vaccines, pork, or any other component of the study drug formulation (including biologic medications). This includes participants with Hereditary Fructose Intolerance.\n2. Participant has a known allergy or hypersensitivity to any of the protocol-required concomitant medications.\n3. Participant has been an active participant in a therapeutic drug, invasive medical device, or vaccine clinical trial within 12 weeks before Screening Visit (SV) 2 (Parts A and B) or 28 days prior to Day 1, TP3 (Part C)\n4. Participant has received teplizumab or any investigational immunomodulatory anti-CD3 treatment within any timeframe prior to screening.\n5. Participant has a significant uncontrolled renal, cardiac, vascular, pulmonary, gastrointestinal, neurologic, haematologic, rheumatologic, oncologic, psychiatric, or immune deficiency that may interfere with the participant's safely participating in the study or with interpretation of the safety and/or efficacy profile of investigational medicinal product (IMP). For any disorders, a participant with a stable, well-controlled condition that is not felt to interfere with study participation may be enrolled.\n6. Participant has any autoimmune disease other than T1D (e.g., rheumatoid arthritis, polyarticular juvenile idiopathic arthritis, psoriatic arthritis, ankylosing spondylitis, multiple sclerosis, systemic lupus erythaematous) that is currently managed with systemic immunotherapy, with the exception of clinically stable thyroid or celiac disease.\n7. Participant is prone to infections, or has chronic, recurrent or opportunistic infectious disease, including but not limited to renal, respiratory or skin infections, Pneumocystis carinii, aspergillosis, latent or active granulomatous infection, histoplasmosis, or coccidioidomycosis.\n8. Participant has a history of or serologic evidence at screening of current or past infection with human immunodeficiency virus (HIV)-1 or 2, hepatitis B virus (HBV), or hepatitis C virus (HCV) antibodies.\n9. Evidence of active or latent tuberculosis (TB) as documented by medical history and examination, chest X-rays (posterior anterior and lateral), and/or TB testing. Note: Blood testing (e.g., QuantiFERON\u00ae TB Gold test) is strongly preferred; if not available, any local approved TB test is allowed.\n10. Serious systemic viral, bacterial, or fungal infection (e.g., pneumonia, pyelonephritis), infection requiring hospitalization or IV anti-infective treatments or significant acute or chronic viral (including hi",
+   "min_age": "5 Years",
+   "max_age": "40 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07187531",
+   "site_count": 67,
+   "nearest_site": "Barts Health NHS Trust - The Royal London Hospital, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07784270",
+   "title": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Type 2 Diabetes Mellitus and Obesity or Overweight",
+   "conditions": [
+    "Obesity or Overweight",
+    "Diabetes Mellitus, Type 2"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity. Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+   "criteria": "Inclusion Criteria:\n\n* Males \\& females (inclusive of all gender identities) age \u226518 years\n* BMI \u226527 kg/m2\n* Diagnosed with T2DM \u226590 days prior to Screening\n* HbA1c value at Screening of \u22656.0% (42 mmol/mol) and \u226410% (86 mmol/mol) managed with diet and exercise alone or with a stable dose of any oral glycaemic-lowering agent (as per local labelling)\n* Stable body weight (\u22645% body weight change) for at least 3 months prior to Randomisation\n* History of at least one self-reported unsuccessful attempt to lose body weight in lifetime\n\nExclusion Criteria:\n\n* Obesity primarily caused by other endocrine disorders\n* Type 1 diabetes mellitus (or any other diabetes mellitus that is not clearly Type 2 diabetes), OR have history of ketoacidosis or hyperosmolar coma/state within 3 months prior to Screening\n* Significant hepatobiliary disease and/or any of the following results at Screening:\n\n  * ALT \u2265 3.0 X ULN\n  * AST \u2265 3.0 X ULN\n  * TBL \\> 1.5 X ULN (except for cases of known Gilbert's Syndrome)\n* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation\n* Use of insulin therapy for T2DM within 3 months prior to screening",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07784270",
+   "site_count": 58,
+   "nearest_site": "Research Site, Northwood, United Kingdom",
+   "distance_km": 24
+  },
+  {
+   "nct_id": "NCT07422532",
+   "title": "A Multi-centre Trial to Assess the Efficacy and Safety of the Omnipod 5 System in People With Type 2 Diabetes Undergoing Haemodialysis",
+   "conditions": [
+    "Type 2 Diabetes",
+    "Chronic Kidney Disease 5D"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "Diabetes is the leading cause of kidney failure in the UK. Many people with diabetes and advanced kidney failure inject themselves with insulin and do finger-prick blood glucose tests. Managing diabetes in people with advanced kidney disease is challenging, with fluctuating glucose levels and an increased risk of unsafe low glucose levels. We now have continuous glucose monitors (CGM), which allow people to monitor glucose without painful fingerprick tests. CGM can be combined with insulin pumps to create automated insulin delivery systems (AID) that automatically deliver insulin to control glucose levels. AID systems are currently used in people with type 1 diabetes, but they are not used in people with type 2 diabetes. There is little information on how these systems might help people with diabetes and advanced kidney failure, and on dialysis.\n\nThis study will investigate whether automated insulin delivery can improve glucose levels and quality of life in people with type 2 diabetes treated with more than one insulin injection with advanced kidney failure and undergoing regular haemodialysis treatment. This study will be conducted in four UK centres and will be of a parallel design. We estimate that the trial will require 84 participants to be recruited, and 76 participants to be randomised. We aim for 64 participants across both groups to complete the trial. Participants will wear a glucose sensor at the start. In random order, half will be randomised to AID treatment whil",
+   "criteria": "Inclusion Criteria:\n\n1. Aged 18 years and older\n2. Participant has insulin-treated type 2 diabetes on more than 1 insulin injection per day or insulin pump therapy\n3. Participant has ESKD and is established on out-patient hospital-based haemodialysis treatment at least 3 times a week, via an arterio-venous fistula, graft or central venous catheter\n4. If the participant uses a CGM, the baseline time spent between 3.9 to 10 mmol/L in the last 4 weeks is \\<70%\n5. For those not using CGM screening HbA1c \\>7.0% (53 mmol/mol) and \u2264 12% (108 mmol/mol)\n6. Total daily dose of insulin is \\> 10 units and \\<200 units per day\n7. Literate in English for safe study conduct.\n8. Willing to wear study glucose sensors and the AID system\n9. Willing to follow study-specific instructions\n10. Female participants of childbearing age should be on effective contraception, not sexually active / or have no plans for pregnancy\n11. All patients whether transplant-wait listed or not, are eligible for inclusion.\n\nExclusion Criteria:\n\nExclusion Criteria\n\n1. Any other physical disease or people with known severe mental illness (psychotic disorder, bipolar disorder, dementia, substance and alcohol dependence, learning disabilities, active suicidal ideation) that are likely to interfere with the normal conduct of the study and interpretation of the study results as judged by the investigator\n2. Either current use of peritoneal dialysis or planned modality transfer (transplantation from a live donor with a confirmed date, peritoneal dialysis or conservative care) in the next 18 weeks\n3. Only treated with background (basal) insulin\n4. The participant is currently on AID or more than 2 weeks use of AID in the last 4 weeks\n5. Known or suspected allergy against insulin\n6. Treated with sulphonylureas (use of SGLT2 inhibitors are allowed)\n7. Treated with hydroxyurea (sensor interference)\n8. Presence of unstable retinopathy per Investigator's judgement\n9. Severe bilateral visual impairment\n10. Pregnancy, planned pregnancy in the next 3 months or breastfeeding current or planned glucocorticoid use other than inhaled/ topical use. Stable long-term steroid use is not an exclusion",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07422532",
+   "site_count": 4,
+   "nearest_site": "Guys and St Thomas' Hospitals, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT05866406",
+   "title": "The Effect of Time-Restricted Eating in Cardiometabolic Health",
+   "conditions": [
+    "Obesity",
+    "PreDiabetes"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "Time-restricted eating (TRE) is a dietary manipulation that involves restricting food intake to 6-12 h/day with no energy intake the rest of the day. In rodents, TRE improves metabolic function without caloric restriction, potentially by activating nutrient sensing mechanisms and effects on circadian oscillations. However, an understanding of the effect of TRE on cardiometabolic health in people is not clear and few studies have evaluated this issue. Accordingly, the investigators propose to conduct a randomized controlled trial in people with obesity and prediabetes to determine the effect of 9 h TRE for 12 weeks, without a change in body weight, on key metabolic outcomes that are risk factors for cardiovascular disease (CVD): 1) multi-organ insulin sensitivity; 2) 24 h metabolic homeostasis and diurnal rhythm; and 3) adipose tissue and skeletal muscle biology. The proposed studies will elucidate the cardiometabolic implications of TRE in people with obesity and prediabetes.",
+   "criteria": "Inclusion Criteria:\n\n* must be able to grant voluntary informed consent and comply with the study instructions\n* aged 25-75 years\n* men and women\n* body mass index 27-45 kg/m2\n* fasting plasma glucose 5.6-6.9 mmol/L, or 2h oral glucose tolerance test plasma glucose 7.8-11.1 mmol/L or haemoglobin A1C 39-46 mmol/mol or homeostasis model assessment-insulin resistance (HOMA-IR) score \u22652.73\n* self-reported habitual eating period \u2265 13 h per day\n\nExclusion Criteria:\n\n* shift worker\n* fasting \\>12 h/day more than once a week\n* vegan\n* \\> once a week no food intake after \\~1800 h\n* habitually waking up before \\~0400 h and sleeping before \\~2100 h\n* unstable weight (\\>5% change the last 2 months)\n* Clinical diagnosis of type 1 or 2 diabetes\n* Clinical diagnosis of sleep disorder\n* Clinical diagnosis of eating disorder\n* Clinical diagnosis of cancer in last 5 years\n* conditions that render subject unable to complete all testing procedures (including individuals with known allergies or contraindications to the medications used in this study)\n* use of medications that affect the study outcome measures or increase the risk of study procedures and that cannot be temporarily discontinued (e.g., steroids, alpha- or beta-adrenergic blockers or agonists, etc.)\n* smoking and illegal drug use\n* pregnant or lactating\n* gastrointestinal or bariatric surgery (except cholecystectomy and appendectomy)\n* individuals with electromedical devises\n* prisoners\n* alcohol abuse",
+   "min_age": "25 Years",
+   "max_age": "75 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT05866406",
+   "site_count": 1,
+   "nearest_site": "Cambridge Clinical Research Center, Cambridge, United Kingdom",
+   "distance_km": 79
+  },
+  {
+   "nct_id": "NCT07931599",
+   "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+   "conditions": [
+    "Diabetes Mellitus, Type 2"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The study is testing zenagamtide in participants with type 2 diabetes. The purpose of this clinical study is to find out if zenagamtide is safe and effective for treating people who have type 2 diabetes. Participants will either get zenagamtide or semaglutide. Which treatment participants get is decided by chance. Zenagamtide is a new medicine that doctors cannot prescribe yet, but it has been tested in humans before.",
+   "criteria": "Inclusion Criteria:\n\n* Male or female (sex assigned at birth, inclusive of all gender identities).\n* Age 18 years or above at the time of signing the informed consent.\n* Diagnosed with type 2 diabetes (T2D) greater than or equal to (\u2265 )180 days before screening.\n* On stable daily dose(s) of metformin, SGLT2 (sodium-glucose cotransporter 2) inhibitor, or both (at effective or maximum tolerated dose as judged by the investigator) prior to screening.\n\nExclusion Criteria:\n\n* Female who is pregnant, breast-feeding or intends to become pregnant or is of childbearing potential and not using adequate contraceptive method.\n* Myocardial infarction, stroke, transient ischaemic attack or hospitalisation for unstable angina pectoris within 60 days before screening.\n* Chronic heart failure classified as being in New York Heart Association (NYHA) Class IV at screening.\n* Planned coronary, carotid or peripheral artery revascularisation.\n* Treatment with any medication for the indication of diabetes or obesity other than stated in the inclusion criteria before screening. However, insulin treatment for gestational diabetes is allowed as well as short term insulin treatment for a maximum of 14 consecutive days. However, insulin treatment for gestational diabetes or short-term insulin treatment for a maximum of 14 consecutive days is allowed.\n* Treatment with glucagon-like-peptide-1 (GLP-1) receptor agonists (RA), dual GLP-1/gastric inhibitory peptide (GIP) RAs (or any other GLP-1 based treatment) or amylin analogues before screening.\n* Participant with diabetic retinopathy or maculopathy who received treatment with retinal photocoagulation, vitrectomy or anti-Vascular Endothelial Growth Factor (anti-VEGF) within 180 days before screening or are expected to require treatment within 180 days after screening. Diabetic retinopathy or maculopathy must be verified by an eye examination performed within 90 days before screening or in the period between screening and randomisation.",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07931599",
+   "site_count": 116,
+   "nearest_site": "Healthcare Central London - South Westminster Centre for Health, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT07064473",
+   "title": "EASi-PROTKT\u2122 - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
+   "conditions": [
+    "Diabetes Mellitus, Type 2",
+    "Hypertension",
+    "Cardiovascular Diseases"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "This study is open to adults with type 2 diabetes, high blood pressure, and cardiovascular disease. People can join the study if they have these conditions and do not have a history of heart failure. The purpose of this study is to find out if a medicine called vicadrostat, when taken with empagliflozin, helps reduce cardiovascular risk in people with these conditions. The study will compare this combination to a placebo version of vicadrostat with empagliflozin.\n\nParticipants are put into 2 groups randomly, which means by chance. One group takes vicadrostat and empagliflozin tablets, and the other group takes placebo tablets with empagliflozin. Placebo tablets look like vicadrostat tablets but do not contain any medicine.\n\nParticipants take a tablet once per day for 2 and a half years and up to 4 years and 3 months. All participants also continue their medication for type 2 diabetes, high blood pressure, and cardiovascular disease. Participants have an equal chance of receiving the study medicine or placebo.\n\nParticipants are in the study for up to 4 years and 3 months. During this time, they visit the study site regularly. During these visits, doctors collect information about participants' health and take blood samples. The doctors document when participants experience cardiovascular events. The doctors also regularly check participants' health and take note of any unwanted effects.",
+   "criteria": "Inclusion Criteria :\n\n* At least 18 years old at time of consent\n* Signed and dated written informed consent in accordance with ICH-GCP and local legislation prior to admission to the trial\n* Women of childbearing potential (WOCBP) must be ready and able to use highly effective methods of birth control per ICH M3 (R2).\n* Participants with medical history of hypertension and on active pharmacological treatment\n* Participants with medical history of type 2 diabetes mellitus (T2DM) and on active pharmacological treatment\n* Established cardiovascular (CV) disease and on active pharmacological treatment\n* At least one additional risk factor for developing heart failure (HF)\n\nExclusion Criteria:\n\n* History of HF or hospitalization for HF or treatment of HF\n* Atrial fibrillation or Atrial flutter with a resting heart rate \\>110 beats per minute (bpm) documented by echocardiogram (ECG) at Visit 1 (screening)\n* Advanced untreated conduction disease or untreated clinically relevant ventricular arrhythmia at Visit 1 (screening)\n* Treatment with an Mineralocorticoid receptor antagonist (MRA)\n* Treatment with amiloride or other potassium-sparing diuretic\n* Receiving the following treatments at Visit 1 (screening) or requiring such treatment before Visit 2 (randomisation), or planned during the trial:\n\n  * A direct renin inhibitor (e.g. aliskiren)\n  * More than one Angiotensin-converting enzyme inhibitor (ACEi) and/or Angiotensin receptor blocker (ARB) (including Angiotensin receptor-neprilysin inhibitor (ARNi)) used simultaneously\n  * Other aldosterone synthase inhibitors (e.g. baxdrostat)\n  * Systemic mineralocorticoid replacement therapy (e.g. fludrocortisone) Further exclusion criteria apply.",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07064473",
+   "site_count": 1102,
+   "nearest_site": "FutureMeds - London, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06318442",
+   "title": "The GAPSID Study - How GLP-1 Analogues Prevent Steroid-Induced Diabetes",
+   "conditions": [
+    "Steroid-Induced Diabetes",
+    "Steroid Induced Hyperglycemia"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "TITLE: How GLP-1 Analogues prevent steroid-induced diabetes (The GAPSID Study)\n\nDESIGN: A double-blind study evaluating how GLP-1 analogues, compared with metformin, prevent hyperglycaemia in response to a 7-day course of dexamethasone (DEX) 6 mg once daily. This is a mechanistic experimental medicine study.\n\nAIMS: To evaluate the mechanisms by which GLP-1 analogues reduce steroid-induced hyperglycaemia compared to metformin.\n\nOUTCOME MEASURES:\n\n* Primary: Glucose tolerance in response to standardised mixed meal test (MMT) lasting for 240 minutes, measured in all participants at baseline and on day 7 DEX.\n* Secondary: Indices of insulin resistance (M-value), beta-cell function (acute insulin response to glucose) and disposition, as measured by a combined IV glucose tolerance test and hyperinsulinaemic-euglycaemic clamp, performed at baseline and on day 7 DEX.\n* Exploratory: Tissue specific changes in adipose AMPK determined from adipose and muscle biopsies, taken from a subset of approximately 8 individuals in each group.\n\nELIGIBILITY: People living with pre-diabetes or lifestyle controlled diabetes\n\nSTUDY DURATION: This study will take place over 3 weeks for each partcipant. Study procedures include 10 days of baseline continuous glucose monitoring (CGM) followed by 7 days of dexamethasone with GLP-1, metformin or placebo. Participants will attend a follow-up visit 3-5 days after completing the 7-day course of study drug. The study will run over a period of 3 years.\n\nANTICIP",
+   "criteria": "Inclusion Criteria:\n\n* Adults \u2265 18 years;\n* Male or female;\n* Pre-diabetes (HbA1c \u226542 and \\<47 mmol/mol, or lifestyle-controlled diabetes (HbA1c \u226548 and \u226452 mmol/mol); measurements within range on two separate occasions \u226590 days apart)\n* Body mass index \u226522.5 kg/m2\n\nExclusion Criteria:\n\n* Prior treatment with any diabetes medication within 90 days;\n* Current or planned pregnancy, or current breastfeeding;\n* Previous treatment with GC (topical, oral, injected) within 30 days or 90 days for extended-release injected GCs (e.g. Depo-Medrone);\n* Continuing requirement for GC treatment (e.g. for steroid replacement, chronic inflammatory or immunological condition);\n* Treatment with medications altering DEX pharmacokinetics (e.g. phenytoin, carbamazepine, ritonavir).\n* History of pancreatitis, renal disease (eGFR \\<30), severe hepatic impairment, gallbladder disorders, or GI disease (e.g. IBD), heart failure, history of medullary thyroid cancer (MTC), or previous skin reactions.\n* History of bleeding disorders of anticoagulant therapies (exclusion from the biopsy substudy only)\n* History of giving blood or having taken part in another non-related study in the last three months\n* History of any other medical, psychological condition, or use of any medications, which, in the opinion of the investigators, would either interfere with the study or compromise the safety of the participant.",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06318442",
+   "site_count": 1,
+   "nearest_site": "Imperial College Healthcare NHS Trust, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT04442334",
+   "title": "The European NAFLD Registry",
+   "conditions": [
+    "NAFLD",
+    "NASH",
+    "NASH - Nonalcoholic Steatohepatitis",
+    "Fibrosis, Liver",
+    "Steatosis of Liver",
+    "Hepatocellular Carcinoma",
+    "Cardiovascular Diseases",
+    "Type 2 Diabetes",
+    "Dyslipidaemia",
+    "Hypertension",
+    "Obesity",
+    "Other Associated Comorbidities"
+   ],
+   "phases": [],
+   "summary": "The European NAFLD Registry is a prospectively recruited, observational study supporting the study of the clinical phenotype, natural history, disease outcomes and pathophysiology of Non-Alcoholic Fatty Liver Disease and Non-Alcoholic Steatohepatitis. The ultimate goals are to better understand the drivers of interpatient variation in disease pathophysiology and severity and to utilise this information to develop and validate biomarkers that, singly or in combination, enable detection and monitoring of disease progression and/or from NAFL through NASH to fibrosis and cirrhosis.",
+   "criteria": "Inclusion Criteria:\n\n1. Age \u226518 years.\n2. Clinically suspected NAFLD based on any of:\n\n   1. Patient with historical liver biopsy providing histological evidence of NAFLD or,\n   2. Patient undergoing liver biopsy for suspected NAFLD with biochemical and/or radiological findings consistent with NAFLD or,\n   3. Patient with radiological evidence of cirrhosis (in absence of an alternative aetiology) plus presence of \u22652 features indicative of the 'metabolic syndrome':\n\n      * Increased waist circumference by ethnically adjusted criteria (e.g. Europid male/female \u226594cm/80cm) or overweight/obese (BMI \u226525);\n      * Raised fasting glucose \u2265100 mg/dL \\[5.6 mmol/L\\], HbA1c \u226548mmol/mol (6.5%) or previously diagnosed insulin resistance/type 2 diabetes mellitus (or on treatment);\n      * Dyslipidaemia (fasting TG level \u2265150 mg/dL \\[1.7 mmol/L\\]; or fasting HDL \\<40 mg/dL \\[1.03 mmol/L\\] in males and \\<50 mg/dL \\[1.29 mmol/L\\] in females; or on treatment);\n      * Hypertension (systolic BP \u2265130 or diastolic BP \u226585 mmHg, or on treatment).\n3. Average alcohol consumption less than 21/14 units/week (males/females) in preceding 6 months and no history of sustained excessive consumption of alcohol in past 5 years.\n\nExclusion Criteria\n\n1. Refusal or inability (lack of capacity) to give informed consent.\n2. Average alcohol ingestion greater than approximately 21/14 units/week (males/females) in preceding 6 months or history of sustained excessive consumption of alcohol in past 5 years.\n3. History or presence of Type 1 diabetes mellitus.\n4. Presence of any other form of chronic liver disease except NAFLD.\n5. Recent (within 12 months) or concomitant use of agents known to cause hepatic steatosis (long-term systemic corticosteroids \\[\\>10 days\\], amiodarone, methotrexate, tamoxifen, tetracycline, high dose oestrogens, valproic acid).\n6. Any contra-indication to liver biopsy.\n7. Recent (within 3 months) change in dose/regimen or introduction of Vitamin E (at a dose \u2265400 IU/day), betaine, s-adenosyl methionine, ursodeoxycholic acid, silymarin or pentoxifylline.\n8. Non-English speaking/unable to access an interpreter. Due to the nature of the study, English language or access to a relevant interpreter is a necessary criterion to ensure lifestyle (diet and exercise) and symptom data are collated.\n9. Patients not meeting inclusion criteria or judged by the investigator to be unsuitable for inclusion in the study.",
+   "min_age": "18 Years",
+   "max_age": "100 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT04442334",
+   "site_count": 33,
+   "nearest_site": "Royal London Hospital, Barts Health NHS Trust, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT05404061",
+   "title": "The Poor Responders Study",
+   "conditions": [
+    "Bariatric Surgery Candidate",
+    "Obesity, Morbid",
+    "Diabetes Mellitus, Type 2"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "Obesity and type 2 diabetes are major causes of illness and premature death worldwide and their incidence is increasing rapidly. Bariatric surgery is considered as the \"gold-standard\" surgical treatment for both conditions.\n\nHowever, not all patients do equally well after surgery and indeed the weight loss experienced by patients undergoing bariatric surgery can vary. As such when patients are seen after bariatric surgery in clinic they fall in one of the following two categories:\n\n1. Good responders: this is the majority of patients who lose the expected amount of weight based on the published studies.\n2. Poor responders: this is a small group of patients who either lose less than the expected amount of weight after bariatric surgery or lose the expected amounts of weight early after surgery but then regain a substantial proportion of the weight they have lost.\n\nThe so-called \"poor responders\" are exposed to all the risks of the operation and do not benefit from the weight loss as much as good responders.\n\nThis study would therefore like to investigate the physiological factors that distinguish poor from good responders before, and after bariatric surgery. The study team hypothesizes that compared to good responders, poor responders exhibit:\n\n1. a smaller degree of fullness sensation after a meal,\n2. a lower energy expenditure after a meal, and\n3. genetic changes (single nucleotide polymorphisms) that predispose the poor responder to development of obesity.\n\nIn addition, the",
+   "criteria": "Inclusion Criteria:\n\n* Aged 18 -70 years.\n* Male or female.\n* Previous bariatric surgery for obesity and/or diabetes (studies 1 and 2).\n* \u22651 year interval after bariatric surgery (studies 1 and 2).\n* Awaiting bariatric surgery at the Imperial Weight Centre (study 3)\n* Able to give informed consent.\n\nExclusion Criteria:\n\n* History of any medical, psychological or other condition, or use of any medications, including over-the-counter products, which, in the opinion of the investigators, would either interfere with the study or potentially cause harm to the volunteer.\n* Without access at home to a telephone or other factor likely to interfere with ability to participate reliably in the study.\n* Pregnancy or breastfeeding.\n* Unable to maintain adequate contraception for the duration of the study and for one month afterwards.\n* History of hypersensitivity to any of the components of the subcutaneous infusions.\n* Donated blood during the preceding 3 months or intention to do so before the end of the study.\n* Any other co-morbidity that would compromise the validity of the study or the safety of the participant such as heart failure or clinically apparent cardiovascular disease.\n* Anatomical or endocrinological pathology causing poor weight loss or weight regain\n* Uncontrolled hypertension (systolic blood pressure of 160 mmHg or above and/or diastolic blood pressure of 100 mmHg or above)\n* Participation in a research study within the last two months.\n* Unable to speak English (this is relevant to answering the psychological questionnaires)",
+   "min_age": "18 Years",
+   "max_age": "70 Years",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT05404061",
+   "site_count": 1,
+   "nearest_site": "Imperial College London, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT04735835",
+   "title": "Personalized Responses to Dietary Composition Trial 3",
+   "conditions": [
+    "Diabetes",
+    "Heart Diseases",
+    "Diet Habit",
+    "Diet Modification",
+    "Healthy",
+    "Obesity",
+    "Metabolism",
+    "Microbial Colonization"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "The PREDICT 3 study will build on previous research in over 2,000 individuals to further refine machine learning models that predict individual responses to foods, with the aim of advancing precision nutrition science and individualized dietary advice. The study incorporates both standardized and controlled dietary intervention, for the purpose of testing postprandial responses to specific mixed meals, in addition to a free-living period with a dietary record for measuring responses to a large variety of meals consumed in a realistic context, where the role of external factors (e.g. exercise, sleep, time of day) on postprandial responses may be determined. For the first time this PREDICT study is built on top of a commercial product which will allow access to a much larger group of participants who are already collecting large amounts of data through digital and biochemical devices that can contribute to science.",
+   "criteria": "Inclusion Criteria:\n\n* Enrolled in the commercial ZOE testing program\n* Any sex\n* Minimum 18 years of age (minimum 19 years of age in Alabama and Nebraska due to state laws)\n* Body mass index (BMI) of greater than or equal to 16.5 kg/m2.\n* Living in the continental US states, other than in New York (excluded from the ZOE testing product also as they are unable to access the dried blood spot service provided by Quest), or living in the UK\n* Able and willing to comply with the study protocol and provide informed consent.\n* Under care for chronic medical conditions (including eating disorders, type 1 diabetes, type 2 diabetes), and confirm they have checked with their primary care physician that this study is safe for them (US cohort only)\n\nExclusion Criteria:\n\n* Cannot safely eat the pre-made test meals which contain standard US ingredients, e.g. due to allergy or recent gastrointestinal surgery, or are unwilling to consume these foods.\n* Are pregnant.\n* Have had a heart attack (myocardial infarction), stroke/transient ischemic attack (TIA), or major surgery in the last two months.\n* Are unable to read and write in English, as the ZOE app is only available in English.",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT04735835",
+   "site_count": 2,
+   "nearest_site": "King's College London, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06451757",
+   "title": "KHENERFIN Study: A Trial to Evaluate the Efficacy and Safety of Sonlicromanol in Primary Mitochondrial Diseases",
+   "conditions": [
+    "Mitochondrial Diseases",
+    "Maternally Inherited Diabetes and Deafness (MIDD)",
+    "Mitochondrial Encephalomyopathy, Lactic Acidosis and Stroke-like Episodes (MELAS)",
+    "Mitochondrial DNA tRNALeu(UUR) m.3243A<G Mutation"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.\n\nIn this study, the effects of sonlicromanol are compared against a placebo, a tablet identical in appearance and taste but without the active drug. Participants take either sonlicromanol or placebo twice daily for a treatment duration of 52 weeks.\n\nIn addition to these primary objectives, the study evaluates the efficacy of sonlicromanol on secondary and exploratory outcomes, as well as its safety and tolerability after one year of treatment.",
+   "criteria": "Inclusion criteria\n\n1. Signed Informed Consent\n2. Males and females aged \u226518 years with a multi-system primary mitochondrial disease.\n3. A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage \u2265 20% in white blood cells \\[=blood heteroplasmy/0.977(age+12)\\]. Or in urine (urinary epithelial cells), or buccal smear or skeletal muscle (results (obtained per local guidance) \u2265 20% must be available prior to the subject being randomized).\n4. Presence of chronic fatigue (not attributable to other etiologies than PMD):\n\n   1. Patient self-reported chronic fatigue for at least 3 months prior to the Screening Visit and recorded in the clinical patient files; AND\n   2. Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.\n5. Presence of mitochondrial myopathy defined as:\n\n5xSST at Screening and Baseline should be \u2265 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).\n\n6\\. Other Inclusion criteria per protocol.\n\nExclusion criteria\n\n1. Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening or plans to use an IMP (other than the study intervention) during the study.\n2. Bone deformities, motor abnormalities or chronic ulcers that in the opinion of the PI may interfere with and/or confound the interpretation of the subject's performance during the 5 times sit to stand test (5XSST).\n3. Surgery of gastrointestinal tract that might interfere with drug absorption. Or severe GI dysmotility, chronic vomiting, diarrhea, bouts of pseudo-obstruction which will impair appropriate IMP absorption in the opinion of the investigator.\n4. Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.\n5. Prior interventional cardiac procedure (e.g., cardiac catheterization, angioplasty/percutaneous coronary intervention, balloon valvuloplasty, etc.) within 3 months prior to screening.\n6. Structural heart disease based on cardiac MRI or Echocardiography (e.g., clinically significant valve disease; i.e., aortic or mitral valve stenosis or regurgitation) and / or Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women) and / or congestive cardiac failure (more severe than grade II) and / or Maximum left-ventricular septal or posterior wall thickness \\> 15 mm and / or Evidence of active myocardial ischaemia, ECG evidence and / or recent history of myocardial infarction (\\< 6-months) and / or coronary angioplasty / coronary bypass surgery (\\< 12 months).\n7. Family history of unexplained/uninvestigated syncope or congenital long and short QT syndrome or sudden death (under the age of 60) and / or Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF or QTcF \\< QT \\< 320ms = abnormally short QtcF\\] and / or Intermittent or persistent WPW (pre-excitation) syndrome on ECG \\[ie: abnormally wide QRS \\> 120ms with slurred up-stroke ('delta' wave) and PR-interval \\< 120ms\\] and / or ECG evidence of atrial fibrillation (permanent, persistent or paroxysmal) and / or\n\n   High grade AV Block \\[2nd-degree AV block Type II (ie: 2:1) or complete AV block (3rd degree) or intermittent conduction system abnormalities with the exception of any of the following:\n   * 1st degree atrioventricular (AV)-block\n   * 2nd degree AV-block Type 1 (Mobitz Type 1 / Wenckebach type)\n   * Right bundle branch block.\n8. History of acute heart failure (within the last 3 months).\n9. Higher degree of AV-blocks (AVB II\u00b0 or III\u00b0).\n10. Other exclusion criteria per protocol",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06451757",
+   "site_count": 7,
+   "nearest_site": "University College London Hospitals NHS Foundation Trust National Hospital for Neurology and Neurosurgery, London, United Kingdom",
+   "distance_km": 0
+  },
+  {
+   "nct_id": "NCT06844539",
+   "title": "taRgeting bEtA-Cell Function To achIeVe Remission of Type 2 diAbeTEs",
+   "conditions": [
+    "Type 2 Diabetes"
+   ],
+   "phases": [
+    "NA"
+   ],
+   "summary": "The main objective of the REACTIVATE study is to investigate whether a period of intensive insulin therapy using closed-loop technology, when combined with diet and lifestyle education, can restore beta-cell function and achieve remission of recent-onset type 2 diabetes.\n\nThis is a single-centre, open-label, randomised, parallel design study comparing up to 12 weeks of fully closed-loop insulin delivery to standard care with a glucose sensor in adults with recent-onset type 2 diabetes. The primary outcome is the number of participants achieving remission of diabetes at 52 weeks, defined as HbA1c below 48mmol/mol after 12 or more weeks off all diabetes medications.\n\nOther key outcomes include area under the curve for C-peptide and glucose during mixed meal tolerance test, the proportion of time spent with glucose levels within and above the target glucose range and mean sensor glucose as recorded by glucose sensor at 52 weeks.\n\nSafety evaluation comprises severe hypoglycaemic episodes, and other adverse and serious adverse events. Utility and human factors outcomes include glucose sensor and closed-loop usage, questionnaires and semi-structured interviews.",
+   "criteria": "Inclusion Criteria:\n\n* Aged 18 years and older\n* Type 2 diabetes diagnosed \\>6 months and \u22645 years ago\n* Treatment with glucose lowering medication for at least 3 months\n* HbA1c \\>48 mmol/mol on analysis from local laboratory or equivalent\n* Willing to wear study devices and follow study instructions\n* Capacity to consent to participate in the study\n\nExclusion Criteria:\n\n* Type 1 diabetes\n* Current use of insulin pump\n* Current use of any closed-loop system\n* Any physical/psychological disease or medication(s) likely to interfere with the conduct of the study and interpretation of the study results, as judged by study clinician\n* Known or suspected allergy against insulin\n* Pregnancy, planned pregnancy, or breast feeding\n* Severe visual or hearing impairment\n* Medically documented allergy towards the adhesive of plasters\n* Serious skin diseases located at places of the body potentially used for localisation of the glucose sensor\n* Drug or alcohol misuse\n* Group 2 driving licence holder",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT06844539",
+   "site_count": 1,
+   "nearest_site": "Addenbrooke's Hospital NHS Foundation Trust, Cambridge, United Kingdom",
+   "distance_km": 79
+  },
+  {
+   "nct_id": "NCT07662135",
+   "title": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus and Impaired Renal Function on Background Dapagliflozin",
+   "conditions": [
+    "Type 2 Diabetes Mellitus",
+    "Type 2 Diabetes With Chronic Kidney Disease"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "summary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of elecoglipron, compared with placebo in adults with type 2 diabetes mellitus (T2DM) and impaired renal function, who are or will be on a background of sodium-glucose cotransporter 2 inhibitor (SGLT2i) dapagliflozin 10 mg as per guideline directed medical therapy (GDMT) for chronic kidney disease (CKD). Additionally, participants are on other glucose-lowering medication(s).",
+   "criteria": "Inclusion Criteria:\n\n* Diagnosed with Type 2 Diabetes Mellitus for at least 90 days prior to screening\n* On SGTL2i or SGLT2i-na\u00efve and other glucose lowering medication(s)\n* HbA1c value:\n\n  1. On stable dose of SGLT2i \u2265 7.0 % to \u2264 10.5% (53 to 91.3 mmol/mol)\n  2. SGLT2i-naive \u2265 7.5% to \u2264 10.5% (58 to 91.3 mmol/mol)\n* Impaired renal function\n* Body mass index (BMI) of \u2265 23 kg/m2 at screening\n* Stable body weight (self-reported or documented) for 90 days prior to screening\n\nExclusion Criteria:\n\n* Type 1 Diabetes, secondary forms of diabetes (including congenital forms), or history of ketoacidosis or hyperosmolar coma\n* Currently receiving or anticipated to receive, therapeutic intervention for diabetic retinopathy and/or macular edema\n* Have had more than one episode of severe hypoglycemia within 180 days prior to screening or has a history of hypoglycemia unawareness or poor recognition of hypoglycemic symptoms\n* Clinically significant condition affecting the upper GI tract or chronic use of any medication that affects gastric motility or gastric emptying\n* History of acute or chronic pancreatitis\n* Severe congestive heart failure (New York Heart Association IV)\n* History/family history of medullary thyroid cancer or multiple endocrine neoplasia type 2",
+   "min_age": "18 Years",
+   "max_age": "N/A",
+   "sex": "ALL",
+   "url": "https://clinicaltrials.gov/study/NCT07662135",
+   "site_count": 130,
+   "nearest_site": "Research Site, Thetford, United Kingdom",
+   "distance_km": 118
+  }
+ ],
+ "matches": [
+  {
+   "nct_id": "NCT07193446",
+   "plain_summary": "This study looks at ways to help adults with type 1 diabetes prevent and manage diabetes distress.",
+   "score": 78,
+   "question_for_doctor": "Have you been using a continuous glucose monitor in the last 3 months?",
+   "criteria_met": [
+    "Must be an adult",
+    "Must have type 1 diabetes",
+    "Type 1 diabetes must have been diagnosed more than 1 year ago",
+    "Must not have been diagnosed less than 1 year ago",
+    "Must not be pregnant"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must have used a continuous glucose monitor within the last 3 months before joining",
+    "Current serious mental health symptoms may exclude participation"
+   ]
+  },
+  {
+   "nct_id": "NCT06782568",
+   "plain_summary": "This study looks at whether ultrasound checks of insulin injection sites can help find and prevent fatty lumps from insulin use in people with diabetes.",
+   "score": 60,
+   "question_for_doctor": "Does he use CGM >70% of the time, and are his CGM results within the study limits?",
+   "criteria_met": [
+    "Age 18 or older",
+    "Has had diabetes for at least 1 year",
+    "Uses insulin injections or an insulin pump"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Currently uses continuous glucose monitoring most of the time (>70% in the last 4 weeks)",
+    "No planned major diabetes treatment changes in the next 6 months",
+    "Meets the glucose variability and time-in-range targets on CGM",
+    "Able to understand English well enough for the study",
+    "No severe medical or mental illness that would interfere with the study",
+    "No known lipodystrophy disorder",
+    "No serious kidney failure (eGFR must be 25 or higher)"
+   ]
+  },
+  {
+   "nct_id": "NCT06325202",
+   "plain_summary": "This study tests a closed-loop insulin system and education program to help people with type 1 diabetes notice and avoid low blood sugar better.",
+   "score": 60,
+   "question_for_doctor": "Does he have hypoglycemia unawareness with a Gold or Clarke score of 4+ , and is his insulin dose under 1 unit/kg/day?",
+   "criteria_met": [
+    "Has type 1 diabetes",
+    "Diabetes for at least 10 years",
+    "HbA1c below 10.5%",
+    "Age 18 to 75"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Can read and speak English",
+    "High score for low-blood-sugar unawareness (Gold or Clarke score 4 or more)",
+    "Random C-peptide below 200 pmol/L",
+    "Total daily insulin dose below 1 unit/kg",
+    "No major medical problem that would limit study participation",
+    "No kidney function too low (eGFR must be 45 or higher)"
+   ]
+  },
+  {
+   "nct_id": "NCT02973412",
+   "plain_summary": "This study examines whether sleep timing and body clock pattern affect blood sugar control in people with diabetes.",
+   "score": 60,
+   "question_for_doctor": "What is his BMI, and does he have any sleep disorder besides sleep apnea?",
+   "criteria_met": [
+    "Has type 1 diabetes or established type 2 diabetes",
+    "Age 18 to 75"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "BMI 45 or lower",
+    "No sleep disorder other than sleep apnea",
+    "Can give informed consent",
+    "Good command of English",
+    "Not a regular cannabis user",
+    "No terminal illness"
+   ]
+  },
+  {
+   "nct_id": "NCT07828626",
+   "plain_summary": "This study is looking at how insulin left in the body may affect health in people with diabetes.",
+   "score": 58,
+   "question_for_doctor": "Was a C-peptide test or diabetes autoantibody test ever done, and what were the results?",
+   "criteria_met": [
+    "Must be 18 or older",
+    "Must have diabetes and use insulin"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "For one part, must have been in a prior StartRight study and agreed to be contacted",
+    "For the type 1 diabetes part, must have known C-peptide or be within 7 years of diagnosis with a positive antibody",
+    "Must not have kidney failure with eGFR below 30"
+   ]
+  },
+  {
+   "nct_id": "NCT04735835",
+   "plain_summary": "This study tests how different meal patterns affect people\u2019s blood sugar and metabolism using a home testing program.",
+   "score": 55,
+   "question_for_doctor": "Is he already enrolled in the ZOE testing program, and does he meet the BMI and meal-tolerance requirements?",
+   "criteria_met": [
+    "Age 18 or older",
+    "Must live in the UK or eligible US locations",
+    "People with chronic conditions like type 1 diabetes can join if they check with their doctor",
+    "Must not be pregnant"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must be enrolled in the ZOE testing program",
+    "Must have BMI of at least 16.5",
+    "Must be able to follow the study and consent",
+    "Must be able to safely eat the test meals",
+    "Must not have had a heart attack, stroke/TIA, or major surgery in the last 2 months",
+    "Must be able to read and write English"
+   ]
+  },
+  {
+   "nct_id": "NCT06435156",
+   "plain_summary": "This study tests sotagliflozin in people with type 1 diabetes who also have heart failure symptoms or high risk of heart failure.",
+   "score": 52,
+   "question_for_doctor": "Do you have heart failure, heart failure symptoms, or heart scan/lab results that meet the study\u2019s heart-failure criteria?",
+   "criteria_met": [
+    "Must be age 18 to under 85",
+    "Must have type 1 diabetes"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must use at least 0.5 units/kg of insulin per day or have BMI at least 25",
+    "Must use a continuous glucose monitor or be willing to use one",
+    "Must have heart failure or be high risk for heart failure",
+    "Must meet heart failure symptom/scan criteria such as NT-proBNP, prior heart failure hospitalization, or abnormal heart function",
+    "Must be NYHA class II to IV",
+    "Must have Kansas City Cardiomyopathy score below 85",
+    "Cannot have recent DKA or severe hypoglycemia",
+    "Cannot be on another SGLT2 inhibitor recently"
+   ]
+  },
+  {
+   "nct_id": "NCT04786262",
+   "plain_summary": "This study is testing an islet cell treatment for people with type 1 diabetes who have severe low blood sugar episodes.",
+   "score": 48,
+   "question_for_doctor": "Have you had at least two severe hypoglycemia episodes in the last year, and have you used a CGM for at least 3 months?",
+   "criteria_met": [
+    "Must be 18 to 65 years old",
+    "Must have type 1 diabetes for at least 5 years and need insulin"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must have had at least two severe low blood sugar episodes in the last 12 months",
+    "Must have used a continuous glucose monitor for at least 3 months before screening",
+    "Cannot have had a prior islet cell transplant, organ transplant, or cell therapy"
+   ]
+  },
+  {
+   "nct_id": "NCT07251257",
+   "plain_summary": "This study follows seafarers who use glucose monitors and insulin to see how well CGM works while at sea.",
+   "score": 45,
+   "question_for_doctor": "Is he an active seafarer with a valid ML5 or ENG1 certificate?",
+   "criteria_met": [
+    "Is a seafarer who needs insulin replacement"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Has a valid ML5 or ENG1 certificate",
+    "Can wear a CGM for 12 months",
+    "Can record glucose readings and activities while at sea",
+    "Within the allowed age range"
+   ]
+  },
+  {
+   "nct_id": "NCT05404061",
+   "plain_summary": "This study looks at why some people do not respond well to bariatric surgery and related treatment support.",
+   "score": 20,
+   "question_for_doctor": "Has he had bariatric surgery before, or is he currently awaiting bariatric surgery at Imperial Weight Centre?",
+   "criteria_met": [
+    "Age 18 to 70 years",
+    "Must not be pregnant or breastfeeding"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must have had bariatric surgery before, or be waiting for bariatric surgery in the study center",
+    "Must be able to give informed consent",
+    "Must not have another condition or medicine that would interfere with the study or cause harm",
+    "Must have a way to participate reliably, including phone access",
+    "Must not have uncontrolled high blood pressure",
+    "Must not have joined another research study in the last 2 months",
+    "Must be able to speak English"
+   ]
+  },
+  {
+   "nct_id": "NCT07422532",
+   "plain_summary": "This study tests the Omnipod 5 insulin system in people with type 2 diabetes who are on hemodialysis.",
+   "score": 15,
+   "question_for_doctor": "This trial is specifically for people with type 2 diabetes on hemodialysis. Does the patient have end-stage kidney disease and regular hemodialysis, or is that not the case?",
+   "criteria_met": [
+    "Must be 18 or older",
+    "Must be using more than one insulin shot a day or an insulin pump",
+    "If not using CGM, HbA1c must be above 7.0% and at most 12%"
+   ],
+   "criteria_failed": [
+    "Must have insulin-treated type 2 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have end-stage kidney disease and be on regular outpatient hemodialysis at least 3 times a week",
+    "If using CGM, time in range must be under 70%",
+    "Must use between 10 and 200 units of insulin per day",
+    "Must speak/read English well enough for study safety",
+    "Must be willing to wear sensors and follow instructions",
+    "Must not currently be on AID or have used it recently",
+    "Must not have unstable eye disease or severe vision loss"
+   ]
+  },
+  {
+   "nct_id": "NCT07125365",
+   "plain_summary": "This registry follows people who have positive diabetes-related autoantibodies.",
+   "score": 15,
+   "question_for_doctor": "Was this meant for someone with positive autoantibodies but not already on insulin?",
+   "criteria_met": [
+    "Age 6 months to 70 years",
+    "Lives in the UK"
+   ],
+   "criteria_failed": [
+    "Not currently needing subcutaneous insulin (you: Uses an insulin pump)"
+   ],
+   "criteria_unknown": [
+    "Positive islet autoantibody test",
+    "Able to give consent"
+   ]
+  },
+  {
+   "nct_id": "NCT07222137",
+   "plain_summary": "This study tests baricitinib to delay type 1 diabetes from getting worse in people who are still in an early stage.",
+   "score": 10,
+   "question_for_doctor": "This trial is for early-stage type 1 diabetes. Has there ever been a stage 1b or stage 2 diagnosis, or is this definitely long-standing type 1 diabetes?",
+   "criteria_met": [
+    "Must be age 1 to 35",
+    "Cannot have another type of diabetes"
+   ],
+   "criteria_failed": [
+    "Must have stage 1b or stage 2 type 1 diabetes, not established type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have had at least two diabetes-related autoantibodies on two occasions",
+    "Must weigh at least 8 kg",
+    "Cannot have heart disease, stroke, or heart failure",
+    "Cannot have high risk of blood clots, cancer, or serious infection"
+   ]
+  },
+  {
+   "nct_id": "NCT07187531",
+   "plain_summary": "This study tests an immune medicine to slow or stop early type 1 diabetes right after diagnosis.",
+   "score": 10,
+   "question_for_doctor": "This trial is for very recent type 1 diabetes. Because the diabetes was diagnosed 10 years ago, is there any chance the record reflects something other than the original diagnosis date?",
+   "criteria_met": [
+    "Must be 5 to 40 years old"
+   ],
+   "criteria_failed": [
+    "Must have been diagnosed with type 1 diabetes within the last 100 days (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have a random C-peptide of at least 0.2 nmol/L",
+    "Must have at least one positive type 1 diabetes antibody test",
+    "Must be able to consent and follow the study plan",
+    "Must not have had recent participation in another drug/device/vaccine trial",
+    "Must not have had teplizumab or similar anti-CD3 treatment before",
+    "Must not have major uncontrolled organ disease or immune deficiency",
+    "Must not have other autoimmune disease needing systemic immune treatment",
+    "Must not have HIV, hepatitis B, hepatitis C, or active/latent TB"
+   ]
+  },
+  {
+   "nct_id": "NCT06451757",
+   "plain_summary": "This study tests sonlicromanol in people with a rare mitochondrial disease and ongoing fatigue and muscle problems.",
+   "score": 10,
+   "question_for_doctor": "Does he actually have a confirmed primary mitochondrial disease, especially the m.3243A>G mutation, with chronic fatigue and muscle involvement?",
+   "criteria_met": [
+    "Must be 18 or older"
+   ],
+   "criteria_failed": [],
+   "criteria_unknown": [
+    "Must have a primary mitochondrial disease affecting more than one body system",
+    "Must have a specific mitochondrial gene change (m.3243A>G) with enough measured level",
+    "Must have chronic fatigue for at least 3 months",
+    "Must have mitochondrial myopathy and meet the sit-to-stand test requirement",
+    "Must not have recent use of another investigational medicine",
+    "Must not have major heart, lung, GI, or rhythm problems that would interfere"
+   ]
+  },
+  {
+   "nct_id": "NCT07222332",
+   "plain_summary": "This study tests a medicine called baricitinib to help keep the pancreas working in people who were just diagnosed with type 1 diabetes.",
+   "score": 10,
+   "question_for_doctor": "The main issue is that this trial is for people diagnosed with type 1 diabetes within the last 100 days. Is there any reason to think the diagnosis date could be different, or is this definitely too late?",
+   "criteria_met": [
+    "Must be age 1 to 35 years",
+    "Must not have another type of diabetes"
+   ],
+   "criteria_failed": [
+    "Must have been diagnosed with type 1 diabetes within the last 100 days (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have at least one diabetes-related autoantibody",
+    "Must still have some insulin-making pancreas function (C-peptide at least 0.2 nmol/L)",
+    "Must not have major uncontrolled heart, blood vessel, lung, nerve, blood, cancer, or immune problems",
+    "Must not have a history of or high risk for blood clots or certain cancers",
+    "Must not have a current or recent serious infection",
+    "Must weigh at least 8 kg",
+    "Must be willing and able to follow study visits and procedures"
+   ]
+  },
+  {
+   "nct_id": "NCT07064473",
+   "plain_summary": "This study tests a new medicine together with empagliflozin in people who have type 2 diabetes, high blood pressure, and heart disease.",
+   "score": 5,
+   "question_for_doctor": "This trial is for people with type 2 diabetes plus high blood pressure and heart disease. Does the patient have type 2 diabetes and those heart conditions?",
+   "criteria_met": [
+    "Must be 18 or older"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes on treatment (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have high blood pressure on treatment",
+    "Must have established cardiovascular disease",
+    "Must have at least one extra risk factor for heart failure",
+    "Must not have a history of heart failure or treatment for heart failure",
+    "Must not be on certain blood pressure medicines like mineralocorticoid antagonists or multiple ACE/ARB drugs",
+    "Must not have dangerous rhythm or conduction problems"
+   ]
+  },
+  {
+   "nct_id": "NCT04442334",
+   "plain_summary": "This study tracks people who may have fatty liver disease (NAFLD) to learn more about how it behaves over time.",
+   "score": 5,
+   "question_for_doctor": "Is there any reason he could be considered to have NAFLD despite having type 1 diabetes, or does the type 1 diabetes automatically exclude him?",
+   "criteria_met": [
+    "Age 18 or older"
+   ],
+   "criteria_failed": [
+    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Need suspected NAFLD or cirrhosis with metabolic syndrome features",
+    "Alcohol use must be below the study limit",
+    "Must not have another chronic liver disease besides NAFLD",
+    "Must not have recent or current medicines that can cause fatty liver",
+    "Must be able to have a liver biopsy if needed",
+    "Must not have recently changed certain liver-related supplements or medicines",
+    "Must speak English or have an interpreter"
+   ]
+  },
+  {
+   "nct_id": "NCT07111520",
+   "plain_summary": "This study is testing a new drug combination for people with advanced non-small cell lung cancer.",
+   "score": 0,
+   "question_for_doctor": "This trial is for advanced lung cancer. Is there any history of non-small cell lung cancer, and if so, what stage and prior treatments?",
+   "criteria_met": [
+    "Must be an adult age 18 or older"
+   ],
+   "criteria_failed": [
+    "Must have advanced non-small cell lung cancer, not another disease (you: Patient has type 1 diabetes, not lung cancer)",
+    "Must have advanced/metastatic cancer where surgery or local cure is not possible (you: No cancer diagnosis given)"
+   ],
+   "criteria_unknown": [
+    "Must have measurable cancer disease",
+    "Must have good enough daily functioning (ECOG 0-1)",
+    "If the cancer has no targetable mutation, there must be 1 to 3 prior lines of advanced cancer treatment",
+    "If the cancer has an EGFR-sensitizing mutation, it must have had prior EGFR-targeted treatment including a third-generation EGFR drug",
+    "If the cancer has a targetable mutation other than EGFR-sensitizing mutation, it must have had prior targeted treatment",
+    "Must have no actionable cancer mutation for some study parts",
+    "Must have progressed on or not tolerated prior cancer treatment for some study parts"
+   ]
+  },
+  {
+   "nct_id": "NCT05663515",
+   "plain_summary": "This study compares pancreatitis and cancer risk in people with type 2 diabetes who started exenatide or similar diabetes drugs.",
+   "score": 0,
+   "question_for_doctor": "This study is for type 2 diabetes, so it does not fit if type 1 diabetes is correct.",
+   "criteria_met": [
+    "Must be 18 or older"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Cannot have had type 1 diabetes on the index date (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have at least 12 months of health records before the start date",
+    "Must have started exenatide or another allowed diabetes drug in the study window"
+   ]
+  },
+  {
+   "nct_id": "NCT05142189",
+   "plain_summary": "This trial studies a cancer vaccine called BNT116 in people with advanced non-small cell lung cancer.",
+   "score": 0,
+   "question_for_doctor": "Does he have a diagnosis of non-small cell lung cancer, and if so what stage and mutation status?",
+   "criteria_met": [],
+   "criteria_failed": [
+    "Has non-small cell lung cancer (you: Has type 1 diabetes, not lung cancer)",
+    "Has advanced or unresectable stage III/IV or specific eligible early-stage lung cancer cohorts (you: No cancer diagnosis provided)",
+    "Has measurable lung cancer disease or fits a defined lung-cancer cohort (you: No cancer diagnosis provided)",
+    "Meets the trial\u2019s lung cancer mutation or treatment-group requirements if using those cohorts (you: No cancer diagnosis provided)"
+   ],
+   "criteria_unknown": [
+    "No active systemic treatment against lung cancer"
+   ]
+  },
+  {
+   "nct_id": "NCT07931599",
+   "plain_summary": "This study compares two medicines for adults with type 2 diabetes who are already taking metformin or an SGLT2 medicine.",
+   "score": 0,
+   "question_for_doctor": "This trial is for type 2 diabetes and excludes prior insulin use. Is there any chance the patient\u2019s diabetes type or treatment history is different from what\u2019s listed?",
+   "criteria_met": [
+    "Must be 18 or older",
+    "Must not be pregnant or breastfeeding, and women need birth control if they can become pregnant"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes for at least 180 days (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have used insulin for diabetes before screening (you: Uses an insulin pump)"
+   ],
+   "criteria_unknown": [
+    "Must be on a stable dose of metformin, an SGLT2 inhibitor, or both",
+    "Must not have had recent heart attack, stroke, or unstable angina",
+    "Must not have severe heart failure",
+    "Must not have planned artery procedures",
+    "Must not have used GLP-1 or similar weight-loss/diabetes medicines before screening",
+    "Must not have recently treated diabetic eye disease"
+   ]
+  },
+  {
+   "nct_id": "NCT06318442",
+   "plain_summary": "This study tests whether GLP-1 medicine can help prevent diabetes caused by steroid treatment.",
+   "score": 0,
+   "question_for_doctor": "This study is for prediabetes or very mild diabetes and excludes recent diabetes medicine use. Is there any reason the listed type 1 diabetes or insulin pump use is inaccurate?",
+   "criteria_met": [
+    "Must be an adult 18 or older",
+    "Must not currently be pregnant or breastfeeding"
+   ],
+   "criteria_failed": [
+    "Must have prediabetes or mild lifestyle-controlled diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have taken any diabetes medicine in the last 90 days (you: Uses an insulin pump)"
+   ],
+   "criteria_unknown": [
+    "Must have BMI at least 22.5",
+    "Must not have used steroids recently or need ongoing steroids",
+    "Must not have pancreatitis, severe kidney disease, severe liver disease, gallbladder disease, heart failure, or certain cancers",
+    "Must not have had another study or recent blood donation in the last 3 months"
+   ]
+  },
+  {
+   "nct_id": "NCT07784270",
+   "plain_summary": "This study tests AZD6234 in adults with type 2 diabetes and overweight or obesity.",
+   "score": 0,
+   "question_for_doctor": "The trial is only for type 2 diabetes and excludes people using insulin for type 2 diabetes. Is there any reason this patient might actually have type 2 diabetes instead of type 1?",
+   "criteria_met": [
+    "Must be at least 18 years old",
+    "Must have HbA1c between 6.0% and 10.0%"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must have had type 2 diabetes for at least 90 days (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have used insulin for type 2 diabetes in the last 3 months (you: Uses an insulin pump)"
+   ],
+   "criteria_unknown": [
+    "Must have BMI 27 or higher",
+    "Must have stable weight for 3 months",
+    "Must have tried and failed to lose weight before",
+    "Must not have used a GLP-1 medicine in the last 3 months",
+    "Must not have ketoacidosis or hyperosmolar coma recently"
+   ]
+  },
+  {
+   "nct_id": "NCT05866406",
+   "plain_summary": "This study looks at whether time-restricted eating can improve health in people who do not have diabetes.",
+   "score": 0,
+   "question_for_doctor": "This study excludes anyone with type 1 diabetes. Was the diabetes diagnosis recorded incorrectly, or is this definitely type 1 diabetes?",
+   "criteria_met": [
+    "Must be 25 to 75 years old"
+   ],
+   "criteria_failed": [
+    "Must have prediabetes or mild blood sugar problems, not diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have type 1 or type 2 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must have body mass index between 27 and 45",
+    "Must usually eat over at least a 13-hour window each day",
+    "Must not be a shift worker",
+    "Must not have unstable weight",
+    "Must not have a sleep disorder, eating disorder, recent cancer, or certain surgeries/devices"
+   ]
+  },
+  {
+   "nct_id": "NCT06844539",
+   "plain_summary": "This study tests a medicine to help people with type 2 diabetes get better blood sugar control, possibly toward remission.",
+   "score": 0,
+   "question_for_doctor": "Could this patient actually have type 2 diabetes, or is his known type 1 diabetes with insulin pump use definitive exclusion?",
+   "criteria_met": [
+    "Must be 18 or older",
+    "Must be on glucose-lowering medicine for at least 3 months",
+    "HbA1c must be above 48 mmol/mol (6.5%)",
+    "Must not have pregnancy or breastfeeding"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes diagnosed more than 6 months ago but no more than 5 years ago (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not use an insulin pump (you: Uses an insulin pump)"
+   ],
+   "criteria_unknown": [
+    "Must not use a closed-loop system",
+    "Must not have known insulin allergy"
+   ]
+  },
+  {
+   "nct_id": "NCT05754567",
+   "plain_summary": "This study follows children of women who were in an earlier diabetes pregnancy study to learn about long-term development.",
+   "score": 0,
+   "question_for_doctor": "Was this patient actually enrolled as a child of a CONCEPTT participant?",
+   "criteria_met": [],
+   "criteria_failed": [
+    "Is a child of a woman who took part in the CONCEPTT trial (you: Male, age 34, with type 1 diabetes)"
+   ],
+   "criteria_unknown": []
+  },
+  {
+   "nct_id": "NCT07354971",
+   "plain_summary": "This observational study looks at how exercise test results and fitness relate to outcomes in people getting immune checkpoint cancer drugs.",
+   "score": 0,
+   "question_for_doctor": "Is he being treated with an immune checkpoint inhibitor for a solid tumor, and can he safely do an exercise test?",
+   "criteria_met": [
+    "Age 18 or older"
+   ],
+   "criteria_failed": [
+    "Has a histologically confirmed solid cancer (you: No cancer diagnosis provided)",
+    "Is currently receiving an immune checkpoint inhibitor drug (you: No cancer treatment provided)"
+   ],
+   "criteria_unknown": [
+    "Can do cardiopulmonary exercise testing",
+    "Can provide written consent and follow study visits",
+    "ECOG performance status 0 to 2",
+    "No recent contraindication to exercise testing such as unstable heart or lung problems"
+   ]
+  },
+  {
+   "nct_id": "NCT07662135",
+   "plain_summary": "This study tests a pill for adults with type 2 diabetes who also have kidney problems.",
+   "score": 0,
+   "question_for_doctor": "Is there any possibility his diabetes is being classified as type 2, or does the documented type 1 diabetes rule him out completely?",
+   "criteria_met": [
+    "HbA1c must be in the allowed range"
+   ],
+   "criteria_failed": [
+    "Must have type 2 diabetes for at least 90 days (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "Must be on an SGLT2 medicine or be SGLT2-naive plus other diabetes medicine",
+    "Must have impaired kidney function",
+    "BMI must be at least 23",
+    "Weight must have been stable for 90 days",
+    "Must not have history of ketoacidosis or hyperosmolar coma",
+    "Must not be getting treatment for diabetic eye swelling or retinopathy",
+    "Must not have significant stomach or bowel movement problems"
+   ]
+  },
+  {
+   "nct_id": "NCT07776509",
+   "plain_summary": "This study tests a weight-loss medicine added to incretin-based treatment in adults with obesity or overweight.",
+   "score": 0,
+   "question_for_doctor": "Do they actually have type 2 diabetes or obesity without type 1 diabetes? If type 1 diabetes is confirmed, this trial does not fit.",
+   "criteria_met": [
+    "Must be age 18 or older"
+   ],
+   "criteria_failed": [
+    "Cannot have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
+    "Cannot be using insulin for type 2 diabetes (you: Uses an insulin pump for type 1 diabetes)"
+   ],
+   "criteria_unknown": [
+    "Must have obesity or overweight with a weight-related health problem",
+    "Must be on a stable incretin-based medicine for at least 3 months",
+    "Must have stable body weight for at least 3 months",
+    "Must have tried and failed to lose weight before"
+   ]
+  }
+ ],
+ "saved_at": "10 Dec 2026, 15:14"
+}
