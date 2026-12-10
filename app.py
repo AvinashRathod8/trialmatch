@@ -1,4 +1,8 @@
 """TrialMatch AI — Streamlit UI.  Run:  streamlit run app.py"""
+import hmac
+import os
+import time
+
 import streamlit as st
 
 from match import DEMO, find_matches
@@ -8,6 +12,25 @@ st.title("🧬 TrialMatch AI")
 st.caption("Describe your situation in your own words. We find recruiting clinical trials "
            "and explain, criterion by criterion, whether you might qualify.")
 st.warning("Screening aid only — not medical advice. Always discuss trials with your doctor.", icon="⚠️")
+
+# Searches are billed to our OpenAI key, so a public deployment sets ACCESS_CODE.
+# Without it (e.g. on a laptop) the app is open.
+ACCESS_CODE = os.getenv("ACCESS_CODE", "").strip()
+if ACCESS_CODE and not st.session_state.get("unlocked"):
+    with st.form("access"):
+        entered = st.text_input("Access code", type="password")
+        if st.form_submit_button("Continue", type="primary"):
+            if hmac.compare_digest(entered.strip().encode(), ACCESS_CODE.encode()):
+                st.session_state["unlocked"] = True
+                st.rerun()
+            time.sleep(1)  # slows down guessing
+            st.error("That code isn't right. Please try again.")
+    st.stop()
+
+
+def bullets(items: list[str], if_empty: str) -> str:
+    return "".join(f"\n- {x}" for x in items) or f"\n{if_empty}"
+
 
 text = st.text_area("Tell us about yourself", value=DEMO, height=130)
 
@@ -45,9 +68,9 @@ if st.button("Find my trials", type="primary"):
                          expanded=i == 0 and m["score"] >= 40):
             st.markdown(f"**What it tests:** {m['plain_summary']}")
             c1, c2, c3 = st.columns(3)
-            c1.markdown("**✅ You meet**\n" + "".join(f"\n- {x}" for x in m["criteria_met"]))
-            c2.markdown("**❌ Likely blocks you**\n" + "".join(f"\n- {x}" for x in m["criteria_failed"]))
-            c3.markdown("**❔ Need to check**\n" + "".join(f"\n- {x}" for x in m["criteria_unknown"]))
+            c1.markdown("**✅ You meet**\n" + bullets(m["criteria_met"], "Nothing confirmed yet"))
+            c2.markdown("**❌ Likely blocks you**\n" + bullets(m["criteria_failed"], "Nothing found"))
+            c3.markdown("**❔ Need to check**\n" + bullets(m["criteria_unknown"], "Nothing found"))
             st.info(f"Ask your doctor: {m['question_for_doctor']}")
             if dist:
                 site += f" ({dist})"

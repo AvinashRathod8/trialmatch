@@ -75,6 +75,18 @@ You need Python 3.10 or newer (built and tested on 3.13) and an OpenAI API key.
 
 The default model is `gpt-5.4-mini`. To use another one, set `OPENAI_MODEL` in `.env`.
 
+## Deploying (free)
+
+1. On https://share.streamlit.io, create an app from this repository with `app.py` as the main file.
+2. Under **Advanced settings → Secrets**, add:
+   ```toml
+   OPENAI_API_KEY = "sk-..."
+   ACCESS_CODE = "choose-a-code"
+   ```
+
+Every search is billed to the OpenAI key. With `ACCESS_CODE` set, visitors must enter the code
+before they can search. Without it, the app is open to anyone with the link.
+
 ## Testing
 
 ```

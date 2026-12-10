@@ -1,7 +1,7 @@
 {
  "profile": {
   "condition": "type 1 diabetes",
-  "broad_condition": "diabetes mellitus",
+  "broad_condition": "diabetes",
   "search_terms": [],
   "age": 34,
   "sex": "MALE",
@@ -9,8 +9,8 @@
   "lat": 51.5074,
   "lon": -0.1278,
   "key_facts": [
-   "Type 1 diabetes diagnosed 10 years ago",
-   "Uses an insulin pump",
+   "Diagnosed 10 years ago",
+   "Using an insulin pump",
    "HbA1c around 8"
   ]
  },
@@ -621,586 +621,517 @@
  "matches": [
   {
    "nct_id": "NCT07193446",
-   "plain_summary": "This study looks at ways to help adults with type 1 diabetes prevent and manage diabetes distress.",
-   "score": 78,
-   "question_for_doctor": "Have you been using a continuous glucose monitor in the last 3 months?",
+   "plain_summary": "This study is looking at ways to help adults with type 1 diabetes manage diabetes distress, using CGM and support tools.",
+   "score": 72,
+   "question_for_doctor": "Have I been using a continuous glucose monitor for at least 3 months before joining?",
    "criteria_met": [
-    "Must be an adult",
-    "Must have type 1 diabetes",
-    "Type 1 diabetes must have been diagnosed more than 1 year ago",
-    "Must not have been diagnosed less than 1 year ago",
-    "Must not be pregnant"
+    "I am an adult",
+    "I have had type 1 diabetes for more than 1 year"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Must have used a continuous glucose monitor within the last 3 months before joining",
-    "Current serious mental health symptoms may exclude participation"
+    "I used a continuous glucose monitor for the 3 months before joining"
    ]
   },
   {
    "nct_id": "NCT06782568",
-   "plain_summary": "This study looks at whether ultrasound checks of insulin injection sites can help find and prevent fatty lumps from insulin use in people with diabetes.",
+   "plain_summary": "This study looks at whether ultrasound checks can help prevent insulin bumps under the skin in people with diabetes who use insulin shots or a pump.",
    "score": 60,
-   "question_for_doctor": "Does he use CGM >70% of the time, and are his CGM results within the study limits?",
+   "question_for_doctor": "Do I use CGM enough and do my CGM stats meet the study\u2019s thresholds?",
    "criteria_met": [
     "Age 18 or older",
-    "Has had diabetes for at least 1 year",
-    "Uses insulin injections or an insulin pump"
+    "Has diabetes for at least 1 year and uses either multiple daily injections or an insulin pump"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Currently uses continuous glucose monitoring most of the time (>70% in the last 4 weeks)",
-    "No planned major diabetes treatment changes in the next 6 months",
-    "Meets the glucose variability and time-in-range targets on CGM",
-    "Able to understand English well enough for the study",
-    "No severe medical or mental illness that would interfere with the study",
-    "No known lipodystrophy disorder",
-    "No serious kidney failure (eGFR must be 25 or higher)"
+    "Uses continuous glucose monitoring most of the time in the last 4 weeks",
+    "No planned diabetes treatment changes in the next 6 months, such as starting automated insulin delivery for type 1 diabetes",
+    "CGM glucose variation is high enough and time-in-range is below 70%",
+    "Can do the study visits and understand English well enough",
+    "Does not have severe illness, severe mental illness, lipodystrophy, Dercum's disease, or very poor kidney function"
    ]
   },
   {
    "nct_id": "NCT06325202",
-   "plain_summary": "This study tests a closed-loop insulin system and education program to help people with type 1 diabetes notice and avoid low blood sugar better.",
+   "plain_summary": "This study tests a closed-loop insulin system plus education to help people with type 1 diabetes notice and avoid low blood sugar better.",
    "score": 60,
-   "question_for_doctor": "Does he have hypoglycemia unawareness with a Gold or Clarke score of 4+ , and is his insulin dose under 1 unit/kg/day?",
+   "question_for_doctor": "Do I have impaired low-blood-sugar awareness, and is my daily insulin dose low enough for this trial?",
    "criteria_met": [
     "Has type 1 diabetes",
-    "Diabetes for at least 10 years",
-    "HbA1c below 10.5%",
-    "Age 18 to 75"
+    "Has had diabetes for at least 10 years",
+    "HbA1c is below 10.5%"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
+    "Uses less than 1 unit of insulin per kg per day",
+    "Has low blood sugar awareness, shown by Gold or Clarke score of 4 or higher",
     "Can read and speak English",
-    "High score for low-blood-sugar unawareness (Gold or Clarke score 4 or more)",
-    "Random C-peptide below 200 pmol/L",
-    "Total daily insulin dose below 1 unit/kg",
-    "No major medical problem that would limit study participation",
-    "No kidney function too low (eGFR must be 45 or higher)"
+    "Does not have kidney failure, severe medical problems, active substance abuse, or recent mental health hospitalization"
    ]
   },
   {
    "nct_id": "NCT02973412",
-   "plain_summary": "This study examines whether sleep timing and body clock pattern affect blood sugar control in people with diabetes.",
+   "plain_summary": "This study looks at whether a person's sleep pattern is linked to blood sugar control in people with diabetes.",
    "score": 60,
-   "question_for_doctor": "What is his BMI, and does he have any sleep disorder besides sleep apnea?",
+   "question_for_doctor": "Do I have any sleep disorder or medication use that would keep me out of this study?",
    "criteria_met": [
-    "Has type 1 diabetes or established type 2 diabetes",
+    "Has type 1 diabetes or established type 2 diabetes for more than 6 months",
     "Age 18 to 75"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "BMI 45 or lower",
-    "No sleep disorder other than sleep apnea",
-    "Can give informed consent",
-    "Good command of English",
-    "Not a regular cannabis user",
-    "No terminal illness"
-   ]
-  },
-  {
-   "nct_id": "NCT07828626",
-   "plain_summary": "This study is looking at how insulin left in the body may affect health in people with diabetes.",
-   "score": 58,
-   "question_for_doctor": "Was a C-peptide test or diabetes autoantibody test ever done, and what were the results?",
-   "criteria_met": [
-    "Must be 18 or older",
-    "Must have diabetes and use insulin"
-   ],
-   "criteria_failed": [],
-   "criteria_unknown": [
-    "For one part, must have been in a prior StartRight study and agreed to be contacted",
-    "For the type 1 diabetes part, must have known C-peptide or be within 7 years of diagnosis with a positive antibody",
-    "Must not have kidney failure with eGFR below 30"
+    "BMI is 45 or lower",
+    "Has no sleep disorder other than sleep apnea",
+    "Can give consent and has good English",
+    "Is not a regular cannabis user",
+    "Does not regularly use certain sleep or wake medicines"
    ]
   },
   {
    "nct_id": "NCT04735835",
-   "plain_summary": "This study tests how different meal patterns affect people\u2019s blood sugar and metabolism using a home testing program.",
+   "plain_summary": "This study tests how different foods affect body responses using a home testing program.",
    "score": 55,
-   "question_for_doctor": "Is he already enrolled in the ZOE testing program, and does he meet the BMI and meal-tolerance requirements?",
+   "question_for_doctor": "Do I need to already be in the ZOE program to qualify for this study?",
    "criteria_met": [
-    "Age 18 or older",
-    "Must live in the UK or eligible US locations",
-    "People with chronic conditions like type 1 diabetes can join if they check with their doctor",
-    "Must not be pregnant"
+    "I am 18 or older",
+    "I live in the UK or continental US outside New York"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Must be enrolled in the ZOE testing program",
-    "Must have BMI of at least 16.5",
-    "Must be able to follow the study and consent",
-    "Must be able to safely eat the test meals",
-    "Must not have had a heart attack, stroke/TIA, or major surgery in the last 2 months",
-    "Must be able to read and write English"
+    "I am enrolled in the ZOE testing program",
+    "I have a BMI of at least 16.5",
+    "I can follow the study plan and give informed consent",
+    "I can safely eat the study meals",
+    "I am able to read and write in English"
    ]
   },
   {
    "nct_id": "NCT06435156",
-   "plain_summary": "This study tests sotagliflozin in people with type 1 diabetes who also have heart failure symptoms or high risk of heart failure.",
+   "plain_summary": "This study is testing sotagliflozin in adults with type 1 diabetes who also have heart failure symptoms or heart problems that raise heart failure risk.",
    "score": 52,
-   "question_for_doctor": "Do you have heart failure, heart failure symptoms, or heart scan/lab results that meet the study\u2019s heart-failure criteria?",
+   "question_for_doctor": "Do I have the heart failure findings and kidney function needed for this study?",
    "criteria_met": [
-    "Must be age 18 to under 85",
-    "Must have type 1 diabetes"
+    "I am 18 to under 85 years old",
+    "I have type 1 diabetes"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Must use at least 0.5 units/kg of insulin per day or have BMI at least 25",
-    "Must use a continuous glucose monitor or be willing to use one",
-    "Must have heart failure or be high risk for heart failure",
-    "Must meet heart failure symptom/scan criteria such as NT-proBNP, prior heart failure hospitalization, or abnormal heart function",
-    "Must be NYHA class II to IV",
-    "Must have Kansas City Cardiomyopathy score below 85",
-    "Cannot have recent DKA or severe hypoglycemia",
-    "Cannot be on another SGLT2 inhibitor recently"
+    "I use enough insulin or have a high BMI",
+    "I use a continuous glucose monitor or am willing to use one",
+    "I have heart failure or clear high risk for heart failure",
+    "My heart failure symptoms are in NYHA class II to IV",
+    "My kidney function is not too low",
+    "I have not recently used an SGLT2 inhibitor"
    ]
   },
   {
    "nct_id": "NCT04786262",
-   "plain_summary": "This study is testing an islet cell treatment for people with type 1 diabetes who have severe low blood sugar episodes.",
-   "score": 48,
-   "question_for_doctor": "Have you had at least two severe hypoglycemia episodes in the last year, and have you used a CGM for at least 3 months?",
+   "plain_summary": "This study is testing a transplant-based treatment for people with type 1 diabetes who have had dangerous low blood sugar episodes.",
+   "score": 45,
+   "question_for_doctor": "Have I had at least two severe low blood sugar episodes in the last year?",
    "criteria_met": [
-    "Must be 18 to 65 years old",
-    "Must have type 1 diabetes for at least 5 years and need insulin"
+    "I am 18 to 65 years old",
+    "I have had type 1 diabetes for at least 5 years"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Must have had at least two severe low blood sugar episodes in the last 12 months",
-    "Must have used a continuous glucose monitor for at least 3 months before screening",
-    "Cannot have had a prior islet cell transplant, organ transplant, or cell therapy"
+    "I had at least two severe low blood sugar episodes in the past year",
+    "I have used a continuous glucose monitor for at least 3 months",
+    "I have not had a prior islet cell transplant, organ transplant, or cell therapy"
    ]
   },
   {
    "nct_id": "NCT07251257",
-   "plain_summary": "This study follows seafarers who use glucose monitors and insulin to see how well CGM works while at sea.",
-   "score": 45,
-   "question_for_doctor": "Is he an active seafarer with a valid ML5 or ENG1 certificate?",
+   "plain_summary": "This study follows seafarers with diabetes who use continuous glucose monitoring while at sea.",
+   "score": 42,
+   "question_for_doctor": "Do I meet the seafarer and medical certificate requirements for this study?",
    "criteria_met": [
-    "Is a seafarer who needs insulin replacement"
+    "Is a seafarer who needs insulin replacement therapy"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Has a valid ML5 or ENG1 certificate",
-    "Can wear a CGM for 12 months",
-    "Can record glucose readings and activities while at sea",
-    "Within the allowed age range"
+    "Has the required medical fitness certificate",
+    "Can and will wear a CGM for 12 months",
+    "Can record glucose problems and activities while at sea"
    ]
   },
   {
    "nct_id": "NCT05404061",
-   "plain_summary": "This study looks at why some people do not respond well to bariatric surgery and related treatment support.",
+   "plain_summary": "This study looks at people after bariatric surgery to understand response to treatment.",
    "score": 20,
-   "question_for_doctor": "Has he had bariatric surgery before, or is he currently awaiting bariatric surgery at Imperial Weight Centre?",
+   "question_for_doctor": "I have not had bariatric surgery, so could I still join this study?",
    "criteria_met": [
-    "Age 18 to 70 years",
-    "Must not be pregnant or breastfeeding"
+    "I am 18 to 70 years old"
    ],
    "criteria_failed": [],
    "criteria_unknown": [
-    "Must have had bariatric surgery before, or be waiting for bariatric surgery in the study center",
-    "Must be able to give informed consent",
-    "Must not have another condition or medicine that would interfere with the study or cause harm",
-    "Must have a way to participate reliably, including phone access",
-    "Must not have uncontrolled high blood pressure",
-    "Must not have joined another research study in the last 2 months",
-    "Must be able to speak English"
+    "I have had bariatric surgery before, or I am waiting for bariatric surgery at Imperial Weight Centre",
+    "I can give informed consent",
+    "I can reliably take part, including having phone access",
+    "I do not have a condition or medicine that would make the study unsafe or unreliable",
+    "I do not have uncontrolled high blood pressure",
+    "I can speak English"
    ]
   },
   {
-   "nct_id": "NCT07422532",
-   "plain_summary": "This study tests the Omnipod 5 insulin system in people with type 2 diabetes who are on hemodialysis.",
+   "nct_id": "NCT07828626",
+   "plain_summary": "This study is looking at whether keeping some insulin production helps people with diabetes stay healthier.",
    "score": 15,
-   "question_for_doctor": "This trial is specifically for people with type 2 diabetes on hemodialysis. Does the patient have end-stage kidney disease and regular hemodialysis, or is that not the case?",
+   "question_for_doctor": "Do I have a recent C-peptide or antibody result that would still qualify me?",
    "criteria_met": [
-    "Must be 18 or older",
-    "Must be using more than one insulin shot a day or an insulin pump",
-    "If not using CGM, HbA1c must be above 7.0% and at most 12%"
+    "I am 18 or older",
+    "I have type 1 diabetes"
    ],
    "criteria_failed": [
-    "Must have insulin-treated type 2 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I have a known C-peptide result, or if not, I was diagnosed within the last 7 years and have a positive islet antibody (you: I was diagnosed 10 years ago.)"
    ],
    "criteria_unknown": [
-    "Must have end-stage kidney disease and be on regular outpatient hemodialysis at least 3 times a week",
-    "If using CGM, time in range must be under 70%",
-    "Must use between 10 and 200 units of insulin per day",
-    "Must speak/read English well enough for study safety",
-    "Must be willing to wear sensors and follow instructions",
-    "Must not currently be on AID or have used it recently",
-    "Must not have unstable eye disease or severe vision loss"
+    "My kidney function is not severely reduced"
+   ]
+  },
+  {
+   "nct_id": "NCT07187531",
+   "plain_summary": "This study is testing whether a treatment called SAB-142 can slow down type 1 diabetes in people who were diagnosed very recently.",
+   "score": 10,
+   "question_for_doctor": "Is my type 1 diabetes too long-standing for this study, even though I\u2019m within the age range?",
+   "criteria_met": [
+    "I must be 5 to 40 years old"
+   ],
+   "criteria_failed": [
+    "I must have type 1 diabetes diagnosed within the last 100 days (you: Diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "I must have a random C-peptide level of at least 0.2 nmol/L at screening",
+    "I must have at least one positive type 1 diabetes autoantibody",
+    "I must be willing and able to follow the study plan",
+    "I must not have a recent or current serious infection or immune problem"
+   ]
+  },
+  {
+   "nct_id": "NCT07222332",
+   "plain_summary": "This study is testing a medicine called baricitinib to help keep the pancreas making insulin in people who were just diagnosed with type 1 diabetes.",
+   "score": 10,
+   "question_for_doctor": "Could my long-standing type 1 diabetes still fit this study, or is the diagnosis too old?",
+   "criteria_met": [
+    "I must be 1 to 35 years old",
+    "I must not have another type of diabetes"
+   ],
+   "criteria_failed": [
+    "I must have been diagnosed with type 1 diabetes within the last 100 days (you: Diagnosed 10 years ago)"
+   ],
+   "criteria_unknown": [
+    "I must have at least one diabetes-related autoantibody on screening",
+    "I must still make some of my own insulin, shown by a C-peptide level at screening",
+    "I must not have a serious current infection or major uncontrolled illness"
    ]
   },
   {
    "nct_id": "NCT07125365",
-   "plain_summary": "This registry follows people who have positive diabetes-related autoantibodies.",
-   "score": 15,
-   "question_for_doctor": "Was this meant for someone with positive autoantibodies but not already on insulin?",
+   "plain_summary": "This study builds a registry of people who have diabetes-related autoantibodies.",
+   "score": 10,
+   "question_for_doctor": "Is ongoing insulin treatment an exclusion for me, even though I live in the UK and fit the age range?",
    "criteria_met": [
     "Age 6 months to 70 years",
     "Lives in the UK"
    ],
    "criteria_failed": [
-    "Not currently needing subcutaneous insulin (you: Uses an insulin pump)"
+    "Does not have ongoing need for injected insulin (you: Using an insulin pump)"
    ],
    "criteria_unknown": [
-    "Positive islet autoantibody test",
-    "Able to give consent"
+    "Has a positive diabetes-related autoantibody test",
+    "Is willing and able to consent"
    ]
   },
   {
    "nct_id": "NCT07222137",
-   "plain_summary": "This study tests baricitinib to delay type 1 diabetes from getting worse in people who are still in an early stage.",
-   "score": 10,
-   "question_for_doctor": "This trial is for early-stage type 1 diabetes. Has there ever been a stage 1b or stage 2 diagnosis, or is this definitely long-standing type 1 diabetes?",
-   "criteria_met": [
-    "Must be age 1 to 35",
-    "Cannot have another type of diabetes"
-   ],
-   "criteria_failed": [
-    "Must have stage 1b or stage 2 type 1 diabetes, not established type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
-   ],
-   "criteria_unknown": [
-    "Must have had at least two diabetes-related autoantibodies on two occasions",
-    "Must weigh at least 8 kg",
-    "Cannot have heart disease, stroke, or heart failure",
-    "Cannot have high risk of blood clots, cancer, or serious infection"
-   ]
-  },
-  {
-   "nct_id": "NCT07187531",
-   "plain_summary": "This study tests an immune medicine to slow or stop early type 1 diabetes right after diagnosis.",
-   "score": 10,
-   "question_for_doctor": "This trial is for very recent type 1 diabetes. Because the diabetes was diagnosed 10 years ago, is there any chance the record reflects something other than the original diagnosis date?",
-   "criteria_met": [
-    "Must be 5 to 40 years old"
-   ],
-   "criteria_failed": [
-    "Must have been diagnosed with type 1 diabetes within the last 100 days (you: Type 1 diabetes diagnosed 10 years ago)"
-   ],
-   "criteria_unknown": [
-    "Must have a random C-peptide of at least 0.2 nmol/L",
-    "Must have at least one positive type 1 diabetes antibody test",
-    "Must be able to consent and follow the study plan",
-    "Must not have had recent participation in another drug/device/vaccine trial",
-    "Must not have had teplizumab or similar anti-CD3 treatment before",
-    "Must not have major uncontrolled organ disease or immune deficiency",
-    "Must not have other autoimmune disease needing systemic immune treatment",
-    "Must not have HIV, hepatitis B, hepatitis C, or active/latent TB"
-   ]
-  },
-  {
-   "nct_id": "NCT06451757",
-   "plain_summary": "This study tests sonlicromanol in people with a rare mitochondrial disease and ongoing fatigue and muscle problems.",
-   "score": 10,
-   "question_for_doctor": "Does he actually have a confirmed primary mitochondrial disease, especially the m.3243A>G mutation, with chronic fatigue and muscle involvement?",
-   "criteria_met": [
-    "Must be 18 or older"
-   ],
-   "criteria_failed": [],
-   "criteria_unknown": [
-    "Must have a primary mitochondrial disease affecting more than one body system",
-    "Must have a specific mitochondrial gene change (m.3243A>G) with enough measured level",
-    "Must have chronic fatigue for at least 3 months",
-    "Must have mitochondrial myopathy and meet the sit-to-stand test requirement",
-    "Must not have recent use of another investigational medicine",
-    "Must not have major heart, lung, GI, or rhythm problems that would interfere"
-   ]
-  },
-  {
-   "nct_id": "NCT07222332",
-   "plain_summary": "This study tests a medicine called baricitinib to help keep the pancreas working in people who were just diagnosed with type 1 diabetes.",
-   "score": 10,
-   "question_for_doctor": "The main issue is that this trial is for people diagnosed with type 1 diabetes within the last 100 days. Is there any reason to think the diagnosis date could be different, or is this definitely too late?",
-   "criteria_met": [
-    "Must be age 1 to 35 years",
-    "Must not have another type of diabetes"
-   ],
-   "criteria_failed": [
-    "Must have been diagnosed with type 1 diabetes within the last 100 days (you: Type 1 diabetes diagnosed 10 years ago)"
-   ],
-   "criteria_unknown": [
-    "Must have at least one diabetes-related autoantibody",
-    "Must still have some insulin-making pancreas function (C-peptide at least 0.2 nmol/L)",
-    "Must not have major uncontrolled heart, blood vessel, lung, nerve, blood, cancer, or immune problems",
-    "Must not have a history of or high risk for blood clots or certain cancers",
-    "Must not have a current or recent serious infection",
-    "Must weigh at least 8 kg",
-    "Must be willing and able to follow study visits and procedures"
-   ]
-  },
-  {
-   "nct_id": "NCT07064473",
-   "plain_summary": "This study tests a new medicine together with empagliflozin in people who have type 2 diabetes, high blood pressure, and heart disease.",
+   "plain_summary": "This study is testing baricitinib to delay progression to stage 3 type 1 diabetes in people who are still earlier in the disease process.",
    "score": 5,
-   "question_for_doctor": "This trial is for people with type 2 diabetes plus high blood pressure and heart disease. Does the patient have type 2 diabetes and those heart conditions?",
+   "question_for_doctor": "Was my diabetes caught at stage 1b or stage 2, with the required autoantibody tests?",
    "criteria_met": [
-    "Must be 18 or older"
+    "I am 1 to 35 years old",
+    "I do not have another type of diabetes"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes on treatment (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I have stage 1b or stage 2 type 1 diabetes, not established later-stage type 1 diabetes (you: I was diagnosed 10 years ago, which suggests established type 1 diabetes.)"
    ],
    "criteria_unknown": [
-    "Must have high blood pressure on treatment",
-    "Must have established cardiovascular disease",
-    "Must have at least one extra risk factor for heart failure",
-    "Must not have a history of heart failure or treatment for heart failure",
-    "Must not be on certain blood pressure medicines like mineralocorticoid antagonists or multiple ACE/ARB drugs",
-    "Must not have dangerous rhythm or conduction problems"
+    "I have had at least two diabetes-related autoantibodies on two occasions",
+    "I weigh at least 8 kg"
    ]
   },
   {
    "nct_id": "NCT04442334",
-   "plain_summary": "This study tracks people who may have fatty liver disease (NAFLD) to learn more about how it behaves over time.",
+   "plain_summary": "This study tracks people with fatty liver disease to learn more about NAFLD.",
    "score": 5,
-   "question_for_doctor": "Is there any reason he could be considered to have NAFLD despite having type 1 diabetes, or does the type 1 diabetes automatically exclude him?",
+   "question_for_doctor": "I have type 1 diabetes, so can I still take part in this liver registry?",
    "criteria_met": [
-    "Age 18 or older"
+    "I am 18 or older"
    ],
    "criteria_failed": [
-    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I do not have type 1 diabetes (you: Diagnosed with type 1 diabetes)"
    ],
    "criteria_unknown": [
-    "Need suspected NAFLD or cirrhosis with metabolic syndrome features",
-    "Alcohol use must be below the study limit",
-    "Must not have another chronic liver disease besides NAFLD",
-    "Must not have recent or current medicines that can cause fatty liver",
-    "Must be able to have a liver biopsy if needed",
-    "Must not have recently changed certain liver-related supplements or medicines",
-    "Must speak English or have an interpreter"
+    "I have suspected NAFLD or signs of fatty liver disease",
+    "I do not drink heavily",
+    "I do not have another chronic liver disease besides NAFLD",
+    "I can speak English or use an interpreter",
+    "I am able to give informed consent"
    ]
   },
   {
    "nct_id": "NCT07111520",
-   "plain_summary": "This study is testing a new drug combination for people with advanced non-small cell lung cancer.",
+   "plain_summary": "This study is testing two cancer drugs together in people with advanced non-small cell lung cancer.",
    "score": 0,
-   "question_for_doctor": "This trial is for advanced lung cancer. Is there any history of non-small cell lung cancer, and if so, what stage and prior treatments?",
+   "question_for_doctor": "Does my medical history include advanced lung cancer with the right tumor testing and prior treatments for this trial?",
    "criteria_met": [
-    "Must be an adult age 18 or older"
+    "I am an adult"
    ],
    "criteria_failed": [
-    "Must have advanced non-small cell lung cancer, not another disease (you: Patient has type 1 diabetes, not lung cancer)",
-    "Must have advanced/metastatic cancer where surgery or local cure is not possible (you: No cancer diagnosis given)"
+    "I have advanced non-small cell lung cancer that cannot be treated with surgery or local cure (you: The profile only says I have type 1 diabetes, not lung cancer.)"
    ],
    "criteria_unknown": [
-    "Must have measurable cancer disease",
-    "Must have good enough daily functioning (ECOG 0-1)",
-    "If the cancer has no targetable mutation, there must be 1 to 3 prior lines of advanced cancer treatment",
-    "If the cancer has an EGFR-sensitizing mutation, it must have had prior EGFR-targeted treatment including a third-generation EGFR drug",
-    "If the cancer has a targetable mutation other than EGFR-sensitizing mutation, it must have had prior targeted treatment",
-    "Must have no actionable cancer mutation for some study parts",
-    "Must have progressed on or not tolerated prior cancer treatment for some study parts"
+    "My cancer must have measurable tumors",
+    "I would need a good daily functioning level",
+    "My organs and bone marrow would need to be working well enough",
+    "If I had lung cancer, it would need to match one of the study\u2019s mutation or treatment-history groups"
    ]
   },
   {
    "nct_id": "NCT05663515",
-   "plain_summary": "This study compares pancreatitis and cancer risk in people with type 2 diabetes who started exenatide or similar diabetes drugs.",
+   "plain_summary": "This is a records study comparing diabetes medicines to see who later gets pancreatic cancer.",
    "score": 0,
-   "question_for_doctor": "This study is for type 2 diabetes, so it does not fit if type 1 diabetes is correct.",
+   "question_for_doctor": "Could this records study include someone with type 1 diabetes, or is type 2 diabetes required?",
    "criteria_met": [
-    "Must be 18 or older"
+    "I am 18 or older"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Cannot have had type 1 diabetes on the index date (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I have type 2 diabetes, not type 1 (you: I have type 1 diabetes.)",
+    "I have not had type 1 diabetes on the study date or baseline period (you: I have type 1 diabetes.)"
    ],
    "criteria_unknown": [
-    "Must have at least 12 months of health records before the start date",
-    "Must have started exenatide or another allowed diabetes drug in the study window"
+    "I would have pharmacy and medical records for at least 12 months before the study start"
    ]
   },
   {
    "nct_id": "NCT05142189",
-   "plain_summary": "This trial studies a cancer vaccine called BNT116 in people with advanced non-small cell lung cancer.",
+   "plain_summary": "This is a cancer treatment study for people with advanced non-small cell lung cancer.",
    "score": 0,
-   "question_for_doctor": "Does he have a diagnosis of non-small cell lung cancer, and if so what stage and mutation status?",
+   "question_for_doctor": "Is this trial only for people with advanced lung cancer?",
    "criteria_met": [],
    "criteria_failed": [
-    "Has non-small cell lung cancer (you: Has type 1 diabetes, not lung cancer)",
-    "Has advanced or unresectable stage III/IV or specific eligible early-stage lung cancer cohorts (you: No cancer diagnosis provided)",
-    "Has measurable lung cancer disease or fits a defined lung-cancer cohort (you: No cancer diagnosis provided)",
-    "Meets the trial\u2019s lung cancer mutation or treatment-group requirements if using those cohorts (you: No cancer diagnosis provided)"
+    "Has advanced non-small cell lung cancer, not diabetes (you: Type 1 diabetes; no lung cancer mentioned)"
+   ],
+   "criteria_unknown": []
+  },
+  {
+   "nct_id": "NCT07422532",
+   "plain_summary": "This study is testing the Omnipod 5 insulin system in people with type 2 diabetes who are on hemodialysis.",
+   "score": 0,
+   "question_for_doctor": "Do I need type 2 diabetes and dialysis to qualify, and does my insulin pump use matter?",
+   "criteria_met": [
+    "I must be 18 or older"
+   ],
+   "criteria_failed": [
+    "I must have insulin-treated type 2 diabetes (you: Type 1 diabetes; using an insulin pump)"
    ],
    "criteria_unknown": [
-    "No active systemic treatment against lung cancer"
+    "I must have end-stage kidney disease and be on regular outpatient hemodialysis",
+    "I must not already be using automated insulin delivery recently",
+    "I must not have unstable eye disease or severe vision loss",
+    "I must be willing to use the study sensors and system",
+    "My total daily insulin dose must be between 10 and 200 units"
    ]
   },
   {
    "nct_id": "NCT07931599",
-   "plain_summary": "This study compares two medicines for adults with type 2 diabetes who are already taking metformin or an SGLT2 medicine.",
+   "plain_summary": "This study is testing two weight-loss and blood sugar medicines in people with type 2 diabetes who take metformin or SGLT2 medicine.",
    "score": 0,
-   "question_for_doctor": "This trial is for type 2 diabetes and excludes prior insulin use. Is there any chance the patient\u2019s diabetes type or treatment history is different from what\u2019s listed?",
+   "question_for_doctor": "Because I have type 1 diabetes and use insulin, am I excluded from this study?",
    "criteria_met": [
-    "Must be 18 or older",
-    "Must not be pregnant or breastfeeding, and women need birth control if they can become pregnant"
+    "I must be 18 or older"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes for at least 180 days (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have used insulin for diabetes before screening (you: Uses an insulin pump)"
+    "I must have type 2 diabetes for at least 180 days (you: Type 1 diabetes)",
+    "I must not have had insulin or other diabetes medicines outside the study rules (you: Using an insulin pump)"
    ],
    "criteria_unknown": [
-    "Must be on a stable dose of metformin, an SGLT2 inhibitor, or both",
-    "Must not have had recent heart attack, stroke, or unstable angina",
-    "Must not have severe heart failure",
-    "Must not have planned artery procedures",
-    "Must not have used GLP-1 or similar weight-loss/diabetes medicines before screening",
-    "Must not have recently treated diabetic eye disease"
+    "I must be on metformin, an SGLT2 inhibitor, or both",
+    "I must not have had a GLP-1 or related medicine before screening",
+    "I must not have recent major heart events or planned artery procedures"
+   ]
+  },
+  {
+   "nct_id": "NCT07064473",
+   "plain_summary": "This study is testing vicadrostat plus empagliflozin in people with type 2 diabetes, high blood pressure, and heart disease.",
+   "score": 0,
+   "question_for_doctor": "This trial is for type 2 diabetes\u2014does my type 1 diabetes mean I can\u2019t join?",
+   "criteria_met": [
+    "I must be 18 or older"
+   ],
+   "criteria_failed": [
+    "I must have type 2 diabetes and be on treatment for it (you: Type 1 diabetes)"
+   ],
+   "criteria_unknown": [
+    "I must have high blood pressure treated with medicine",
+    "I must have established cardiovascular disease",
+    "I must have at least one extra risk factor for heart failure",
+    "I must not have a history of heart failure",
+    "I must not be on certain potassium-related medicines"
    ]
   },
   {
    "nct_id": "NCT06318442",
-   "plain_summary": "This study tests whether GLP-1 medicine can help prevent diabetes caused by steroid treatment.",
+   "plain_summary": "This study is testing whether GLP-1 medicine can help prevent diabetes caused by steroid treatment.",
    "score": 0,
-   "question_for_doctor": "This study is for prediabetes or very mild diabetes and excludes recent diabetes medicine use. Is there any reason the listed type 1 diabetes or insulin pump use is inaccurate?",
+   "question_for_doctor": "Is my type 1 diabetes and insulin use an automatic exclusion here?",
    "criteria_met": [
-    "Must be an adult 18 or older",
-    "Must not currently be pregnant or breastfeeding"
+    "I must be an adult 18 or older"
    ],
    "criteria_failed": [
-    "Must have prediabetes or mild lifestyle-controlled diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have taken any diabetes medicine in the last 90 days (you: Uses an insulin pump)"
+    "I must have prediabetes or lifestyle-controlled diabetes, not type 1 diabetes (you: Type 1 diabetes)",
+    "I must not have taken diabetes medicine in the last 90 days (you: Using an insulin pump)"
    ],
    "criteria_unknown": [
-    "Must have BMI at least 22.5",
-    "Must not have used steroids recently or need ongoing steroids",
-    "Must not have pancreatitis, severe kidney disease, severe liver disease, gallbladder disease, heart failure, or certain cancers",
-    "Must not have had another study or recent blood donation in the last 3 months"
+    "I must have a BMI of at least 22.5",
+    "I must not have major kidney, liver, heart, or GI disease"
+   ]
+  },
+  {
+   "nct_id": "NCT06451757",
+   "plain_summary": "This study tests a drug for certain rare mitochondrial diseases that cause fatigue and muscle problems.",
+   "score": 0,
+   "question_for_doctor": "I do not have a mitochondrial disease, so is this trial definitely not for me?",
+   "criteria_met": [
+    "I am 18 or older"
+   ],
+   "criteria_failed": [
+    "I have a confirmed primary mitochondrial disease (you: Type 1 diabetes)"
+   ],
+   "criteria_unknown": [
+    "I have the specific m.3243A>G mitochondrial mutation",
+    "I have had chronic fatigue for at least 3 months",
+    "I have muscle weakness that meets the walking/stand test requirements",
+    "I do not have major heart, lung, or gut problems that would interfere",
+    "I have not recently been in another trial drug study"
    ]
   },
   {
    "nct_id": "NCT07784270",
-   "plain_summary": "This study tests AZD6234 in adults with type 2 diabetes and overweight or obesity.",
+   "plain_summary": "This study is testing AZD6234 in adults with type 2 diabetes who also have overweight or obesity.",
    "score": 0,
-   "question_for_doctor": "The trial is only for type 2 diabetes and excludes people using insulin for type 2 diabetes. Is there any reason this patient might actually have type 2 diabetes instead of type 1?",
+   "question_for_doctor": "This study is for type 2 diabetes and says no recent insulin use\u2014does my type 1 diabetes rule me out completely?",
    "criteria_met": [
-    "Must be at least 18 years old",
-    "Must have HbA1c between 6.0% and 10.0%"
+    "I must be 18 or older",
+    "I must have HbA1c between 6.0% and 10%"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes, not type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must have had type 2 diabetes for at least 90 days (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have used insulin for type 2 diabetes in the last 3 months (you: Uses an insulin pump)"
+    "I must have type 2 diabetes, not type 1 diabetes (you: Type 1 diabetes)",
+    "I must not have used insulin for type 2 diabetes within the last 3 months (you: Using an insulin pump)"
    ],
    "criteria_unknown": [
-    "Must have BMI 27 or higher",
-    "Must have stable weight for 3 months",
-    "Must have tried and failed to lose weight before",
-    "Must not have used a GLP-1 medicine in the last 3 months",
-    "Must not have ketoacidosis or hyperosmolar coma recently"
+    "I must have a BMI of 27 or higher",
+    "I must not have used a GLP-1 medicine within the last 3 months",
+    "I must not have had ketoacidosis or hyperosmolar coma recently"
    ]
   },
   {
    "nct_id": "NCT05866406",
-   "plain_summary": "This study looks at whether time-restricted eating can improve health in people who do not have diabetes.",
+   "plain_summary": "This study is looking at whether limiting the daily eating window helps heart and blood sugar health.",
    "score": 0,
-   "question_for_doctor": "This study excludes anyone with type 1 diabetes. Was the diabetes diagnosis recorded incorrectly, or is this definitely type 1 diabetes?",
+   "question_for_doctor": "Since I have type 1 diabetes, is this study completely off-limits for me?",
    "criteria_met": [
-    "Must be 25 to 75 years old"
+    "I must be 25 to 75 years old"
    ],
    "criteria_failed": [
-    "Must have prediabetes or mild blood sugar problems, not diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have type 1 or type 2 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I must not have type 1 or type 2 diabetes (you: Type 1 diabetes)"
    ],
    "criteria_unknown": [
-    "Must have body mass index between 27 and 45",
-    "Must usually eat over at least a 13-hour window each day",
-    "Must not be a shift worker",
-    "Must not have unstable weight",
-    "Must not have a sleep disorder, eating disorder, recent cancer, or certain surgeries/devices"
+    "I must have a BMI of 27 to 45",
+    "I must have a usual eating window of at least 13 hours a day",
+    "I must not be a shift worker or have certain sleep or eating disorders",
+    "I must not have unstable weight"
    ]
   },
   {
    "nct_id": "NCT06844539",
-   "plain_summary": "This study tests a medicine to help people with type 2 diabetes get better blood sugar control, possibly toward remission.",
+   "plain_summary": "This study tests a treatment plan for adults with type 2 diabetes.",
    "score": 0,
-   "question_for_doctor": "Could this patient actually have type 2 diabetes, or is his known type 1 diabetes with insulin pump use definitive exclusion?",
+   "question_for_doctor": "Since I have type 1 diabetes and use an insulin pump, am I excluded from this study?",
    "criteria_met": [
-    "Must be 18 or older",
-    "Must be on glucose-lowering medicine for at least 3 months",
-    "HbA1c must be above 48 mmol/mol (6.5%)",
-    "Must not have pregnancy or breastfeeding"
+    "I am 18 or older",
+    "My HbA1c is above 48 mmol/mol (6.5%)"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes diagnosed more than 6 months ago but no more than 5 years ago (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not use an insulin pump (you: Uses an insulin pump)"
+    "I have type 2 diabetes, not type 1 (you: Diagnosed with type 1 diabetes)",
+    "My diabetes was diagnosed more than 6 months ago and within the last 5 years (you: Diagnosed 10 years ago)",
+    "I do not use an insulin pump (you: Using an insulin pump)"
    ],
    "criteria_unknown": [
-    "Must not use a closed-loop system",
-    "Must not have known insulin allergy"
+    "I am taking glucose-lowering medicine for at least 3 months",
+    "I do not use a closed-loop system"
    ]
   },
   {
    "nct_id": "NCT05754567",
-   "plain_summary": "This study follows children of women who were in an earlier diabetes pregnancy study to learn about long-term development.",
+   "plain_summary": "This study follows children from a past diabetes pregnancy study to see how they develop.",
    "score": 0,
-   "question_for_doctor": "Was this patient actually enrolled as a child of a CONCEPTT participant?",
+   "question_for_doctor": "Is this trial meant for me, or only for children of women who were in the CONCEPTT study?",
    "criteria_met": [],
    "criteria_failed": [
-    "Is a child of a woman who took part in the CONCEPTT trial (you: Male, age 34, with type 1 diabetes)"
+    "Is a child of a woman who took part in the CONCEPTT trial (you: Adult male with type 1 diabetes)"
    ],
    "criteria_unknown": []
   },
   {
    "nct_id": "NCT07354971",
-   "plain_summary": "This observational study looks at how exercise test results and fitness relate to outcomes in people getting immune checkpoint cancer drugs.",
+   "plain_summary": "This study looks at fitness and other health measures in people getting immune checkpoint cancer drugs.",
    "score": 0,
-   "question_for_doctor": "Is he being treated with an immune checkpoint inhibitor for a solid tumor, and can he safely do an exercise test?",
-   "criteria_met": [
-    "Age 18 or older"
-   ],
+   "question_for_doctor": "Do I need to have a solid cancer and be on immune checkpoint treatment to join this study?",
+   "criteria_met": [],
    "criteria_failed": [
-    "Has a histologically confirmed solid cancer (you: No cancer diagnosis provided)",
-    "Is currently receiving an immune checkpoint inhibitor drug (you: No cancer treatment provided)"
+    "Has a solid cancer (you: Type 1 diabetes; no cancer mentioned)"
    ],
    "criteria_unknown": [
-    "Can do cardiopulmonary exercise testing",
-    "Can provide written consent and follow study visits",
-    "ECOG performance status 0 to 2",
-    "No recent contraindication to exercise testing such as unstable heart or lung problems"
+    "Is currently receiving immune checkpoint inhibitor treatment",
+    "Can do exercise testing",
+    "Can give written consent and follow the study plan"
    ]
   },
   {
    "nct_id": "NCT07662135",
-   "plain_summary": "This study tests a pill for adults with type 2 diabetes who also have kidney problems.",
+   "plain_summary": "This study tests a new pill for adults with type 2 diabetes and kidney problems.",
    "score": 0,
-   "question_for_doctor": "Is there any possibility his diabetes is being classified as type 2, or does the documented type 1 diabetes rule him out completely?",
+   "question_for_doctor": "Because I have type 1 diabetes, am I ineligible for this kidney study?",
    "criteria_met": [
-    "HbA1c must be in the allowed range"
+    "My HbA1c is in the study range"
    ],
    "criteria_failed": [
-    "Must have type 2 diabetes for at least 90 days (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Must not have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)"
+    "I have type 2 diabetes for at least 90 days (you: Diagnosed with type 1 diabetes)",
+    "I do not have type 1 diabetes or prior ketoacidosis/coma (you: Diagnosed with type 1 diabetes)"
    ],
    "criteria_unknown": [
-    "Must be on an SGLT2 medicine or be SGLT2-naive plus other diabetes medicine",
-    "Must have impaired kidney function",
-    "BMI must be at least 23",
-    "Weight must have been stable for 90 days",
-    "Must not have history of ketoacidosis or hyperosmolar coma",
-    "Must not be getting treatment for diabetic eye swelling or retinopathy",
-    "Must not have significant stomach or bowel movement problems"
+    "I am on diabetes medicine",
+    "I have impaired kidney function",
+    "My BMI is at least 23",
+    "My weight has been stable for 90 days"
    ]
   },
   {
    "nct_id": "NCT07776509",
-   "plain_summary": "This study tests a weight-loss medicine added to incretin-based treatment in adults with obesity or overweight.",
+   "plain_summary": "This study is testing AZD6234 in adults with obesity or overweight who are already on stable incretin-based treatment.",
    "score": 0,
-   "question_for_doctor": "Do they actually have type 2 diabetes or obesity without type 1 diabetes? If type 1 diabetes is confirmed, this trial does not fit.",
+   "question_for_doctor": "Is this trial completely off-limits because I have type 1 diabetes?",
    "criteria_met": [
-    "Must be age 18 or older"
+    "I am 18 or older"
    ],
    "criteria_failed": [
-    "Cannot have type 1 diabetes (you: Type 1 diabetes diagnosed 10 years ago)",
-    "Cannot be using insulin for type 2 diabetes (you: Uses an insulin pump for type 1 diabetes)"
+    "I do not have type 1 diabetes (you: I have type 1 diabetes.)"
    ],
    "criteria_unknown": [
-    "Must have obesity or overweight with a weight-related health problem",
-    "Must be on a stable incretin-based medicine for at least 3 months",
-    "Must have stable body weight for at least 3 months",
-    "Must have tried and failed to lose weight before"
+    "I have obesity or overweight with a related health problem",
+    "I am on a stable incretin-based medicine for at least 3 months"
    ]
   }
  ],
- "saved_at": "10 Dec 2026, 15:14"
+ "saved_at": "10 Dec 2026, 15:56"
 }
